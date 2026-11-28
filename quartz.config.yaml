@@ -161,11 +161,10 @@ plugins:
     enabled: true
     options:
       localGraph:
-        depth: 2
-        repelForce: 5
+        repelForce: 1
+        fontSize: 0.4
       globalGraph:
-        depth: 2
-        repelForce: 5
+        repelForce: 1
     layout:
       position: right
       priority: 10
