@@ -147,12 +147,10 @@ plugins:
     enabled: true
   - source: "@quartz-community/tag-page"
     enabled: true
-
-# ----------- EXPLORER -------------
   - source: "@quartz-community/explorer"
     enabled: true
     options:
-      title: Wiki
+      title: Campign Wiki
       sort:
         - { by: folder, direction: desc }
         - title
@@ -164,8 +162,10 @@ plugins:
     options:
       localGraph:
         depth: 2
+        repelForce: 5
       globalGraph:
         depth: 2
+        repelForce: 5
     layout:
       position: right
       priority: 10
