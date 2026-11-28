@@ -1,6 +1,8 @@
 ---
 title: Served Ice Cold
 date: 2026-11-06
+tags:
+  - Adventure
 ---
 # Served Ice Cold
 

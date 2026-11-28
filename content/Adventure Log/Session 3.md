@@ -1,6 +1,8 @@
 ---
 date: 2026-10-29
 title: Pierce the Veil
+tags:
+  - Adventure
 ---
 # Summary
 

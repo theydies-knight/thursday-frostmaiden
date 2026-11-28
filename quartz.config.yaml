@@ -161,10 +161,12 @@ plugins:
     enabled: true
     options:
       localGraph:
-        repelForce: 1
+        depth: 2
+        repelForce: .8
         fontSize: 0.4
+        tagExclude: [adventure]
       globalGraph:
-        repelForce: 1
+        repelForce: .8
     layout:
       position: right
       priority: 10

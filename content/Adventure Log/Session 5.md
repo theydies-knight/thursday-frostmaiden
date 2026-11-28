@@ -1,6 +1,8 @@
 ---
 title: To Burn With No Heat
 date: 2026-11-12
+tags:
+  - Adventure
 ---
 # Summary
 

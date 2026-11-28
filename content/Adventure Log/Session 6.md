@@ -1,6 +1,8 @@
 ---
 title: Cold Blast
 date: 2026-11-20
+tags:
+  - Adventure
 ---
 # Summary
 

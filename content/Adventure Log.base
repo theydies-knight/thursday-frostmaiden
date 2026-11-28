@@ -13,8 +13,12 @@ views:
       - file.name
       - title
       - date
+      - tags
     sort:
       - property: date
         direction: DESC
       - property: title
         direction: DESC
+    columnSize:
+      note.title: 255
+      note.date: 142

@@ -1,6 +1,8 @@
 ---
 title: Before We Begin...
 date: 2026-10-01
+tags:
+  - Adventure
 ---
 # Session Zero
 
