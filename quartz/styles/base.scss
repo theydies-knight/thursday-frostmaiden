@@ -459,7 +459,7 @@ h6,
 thead {
   font-family: var(--headerFont);
   color: var(--dark);
-  font-weight: revert;
+  font-weight: normal;
   margin-bottom: 0;
 
   article > & > a[role="anchor"] {
