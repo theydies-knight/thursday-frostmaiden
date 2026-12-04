@@ -1,0 +1,5 @@
+---
+affiliations:
+  - "[[Beldora]]"
+  - "[[Niam Sol]]"
+---

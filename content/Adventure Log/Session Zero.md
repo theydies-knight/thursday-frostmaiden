@@ -14,7 +14,7 @@ Beyond the Spine of the World lay Icewind Dale — a land trapped in unnatural d
 
 In one bleak settlement, unlikely souls gravitated together. [[Niam Sol]], a wildfire druid and musician, finished a set in a quiet tavern. Beside him, his fiery falcon familiar Teallach perched restlessly. Niam preferred trees to people, but the unending winter pushed him toward company. He soon realized the patrons around him were worth keeping close — surviving Icewind Dale alone was a death sentence.
 
-Nearby, [[Luxenfrix the Second]] — a towering white dragonborn clad in mismatched furs, leather, and chainmail — posted by the tavern door. He avoided company. Experience taught him that distance kept trouble at bay. Sitting by the exit, he traced the sharp edge of a wooden hawthorn totem — his holy symbol — until it drew blood, which he quietly sucked away.
+Nearby, [[Luxenfrix]] — a towering white dragonborn clad in mismatched furs, leather, and chainmail — posted by the tavern door. He avoided company. Experience taught him that distance kept trouble at bay. Sitting by the exit, he traced the sharp edge of a wooden hawthorn totem — his holy symbol — until it drew blood, which he quietly sucked away.
 
 Across the room, [[Ji-rah]], a blue-scaled dragonborn barbarian with curling horns and a bear-hide coat, sprawled across a booth. Tankards and prey remains surrounded him. A fresh beast tail joined his trophy collection as he fingered a small belt bracelet — a memento from the parents who abandoned him.
 

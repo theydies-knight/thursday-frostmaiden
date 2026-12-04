@@ -4,6 +4,7 @@ aliases:
 tags:
   - Resource
 description:
+title:
 ---
 # Chardalyn: a History
 

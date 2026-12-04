@@ -6,6 +6,12 @@ tags:
 affiliations:
   - "[[Old MacDonald]]"
 description: A satyr vestige warlock selling personal wool who shatters foes with hay-bursting eldritch magic
+party:
+  - "[[Io Astraea|Io]]"
+  - "[[Ji-rah]]"
+  - "[[Ingrid Verdugo]]"
+  - "[[Luxenfrix]]"
+  - "[[Niam Sol]]"
 ---
 
 # Summary

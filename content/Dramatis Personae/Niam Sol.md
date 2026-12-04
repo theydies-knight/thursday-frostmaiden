@@ -5,6 +5,8 @@ aliases:
   - Niam
 affiliations:
   - "[[The Harpers]]"
+  - "[[Lathander]]"
+  - "[[Beldora]]"
 description: A shadar-kai wildfire druid and secret Harper spy whose brutal interrogation shadowed his faith
 ---
 
