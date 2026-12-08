@@ -162,11 +162,11 @@ plugins:
     options:
       localGraph:
         depth: 2
-        repelForce: .8
+        repelForce: 0.8
         fontSize: 0.4
-        tagExclude: [adventure]
+        tagExclude: [ adventure ]
       globalGraph:
-        repelForce: .8
+        repelForce: 0.8
     layout:
       position: right
       priority: 10
@@ -278,6 +278,14 @@ plugins:
       darkMode: auto
       exportPadding: 20
     order: 50
+  - source: "@quartz-community/obsidian-plugin-ttrpg-tools-maps"
+    enabled: true
+    options:
+      blockLanguage: zoommap
+      inlineBlockHeaderId: ZOOMMAP-DATA
+      maxInlineDataBytes: 0
+      defaultIconKey: pin-red
+    order: 55
 layout:
   groups:
     toolbar:
