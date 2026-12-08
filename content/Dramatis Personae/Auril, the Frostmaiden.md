@@ -11,6 +11,8 @@ aliases:
   - Queen of Frozen Tears
   - Sovereign of Summers Lost
   - The Icedawn
+adversary:
+  - "[[Selûne]]"
 ---
 # Auril, the Frostmaiden
 

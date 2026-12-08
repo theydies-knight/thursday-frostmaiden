@@ -22,7 +22,7 @@ Auril's winter spell has caused the population of Ten-Towns to dwindle and has h
 ## [[Targos]]
 
 - Overview & Location: Located on Maer Dualdon, enclosed by a protective wooden wall that extends out into its harbor.
-- Population & Leadership: Population ~1,000. Led by Speaker [[Naerth Maxildanarr]]—secretly a senior Zhentarim agent expanding the Black Network's influence—and militia captain [[Skath]].
+- Population & Leadership: Population ~1,000. Led by Speaker [[Naerth Maxildanarr]] and militia captain [[Skath]].
 - Industry & Vibe: Home to the largest fishing fleet and industry in Ten-Towns, centered on knucklehead trout.
 - Sacrifice to Auril: Humanoid (monthly lottery).
 

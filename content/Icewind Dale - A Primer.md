@@ -73,7 +73,7 @@ One of the most unique natural riches that could be found in Icewind Dale was a 
 
 Icewind Dale was once the dwelling place of frost giants, demons, and white dragons. Dwarves and humans came later, carving out lives in the bitter cold and endless wind. Eventually, tales of gold, gems, and ivory drew prospectors and settlers north. These settlers from across Faerûn built the fishing, mining, forestry, and trading camps that grew to be Ten-Towns.
 
-# Inhabitants of Ten-Towns
+# Inhabitants of [[Ten-Towns of Icewind Dale|Ten-Towns]]
 
 Barking sled dogs or clattering wagon wheels herald newcomers to Ten-Towns, as southerners come to trade, escape, or build new lives. Ten-Towns accepts anyone willing to work, as long as they don't stir up trouble. Ten-Towners are tough, weather-tested people from all walks of life who lean on each other to survive. Community and trust are everything here; nobody lives long in the wilderness alone.
 
