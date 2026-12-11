@@ -21,15 +21,13 @@ content:
     fields:
       - name: title
         type: string
-      - name: kind
+      - name: aliases
         type: string
       - name: description
         type: string
       - name: tags
         type: string
         list: true
-      - name: location
-        type: string
       - name: status
         type: string
         list: true
