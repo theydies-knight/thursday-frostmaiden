@@ -1,5 +1,5 @@
 ---
-title: Moonlight-Steel Blade
+title: Moon Touched Sword
 aliases: []
 tags:
   - Key-Item
