@@ -1,11 +1,15 @@
 ---
 unlisted: true
-tags:
-  - Archdevil
-description: Lord of the Nine Hells manipulating Xardorok by masquerading as the duergar goddess Deep Duerra.
 adversary:
   - "[[Levistus]]"
-title: Story
+title: Asmodeus
+description: >-
+  Lord of the Nine Hells manipulating Xardorok by masquerading as the duergar
+  goddess Deep Duerra.
+tags:
+  - Archdevil
+status: []
+affiliations: []
 ---
 # Story
 
