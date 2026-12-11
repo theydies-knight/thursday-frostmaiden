@@ -23,6 +23,7 @@ content:
         type: string
       - name: aliases
         type: string
+        list: false
       - name: description
         type: string
       - name: tags
@@ -36,6 +37,7 @@ content:
         list: true
       - name: body
         type: rich-text
+        list: false
   - name: factions
     label: Factions
     type: collection
