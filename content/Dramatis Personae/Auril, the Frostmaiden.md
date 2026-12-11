@@ -13,6 +13,7 @@ aliases:
   - The Icedawn
 adversary:
   - "[[Selûne]]"
+title: Auril, the Frostmaiden
 ---
 # Auril, the Frostmaiden
 

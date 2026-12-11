@@ -6,4 +6,5 @@ description: Gaunt, mangled-handed proprietor of Triglio in Targos who shared vi
 acquaintance: "[[No One's Coming]]"
 adversary:
   - "[[Torrga Icevein]]"
+title: Jestin Hunrae
 ---
