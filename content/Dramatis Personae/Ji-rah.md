@@ -1,10 +1,13 @@
 ---
+aliases: null
+title: Ji-rah
+description: >-
+  A blue dragonborn barbarian who enlarges in combat and wields deadly lightning
+  breath
 tags:
   - Party
-aliases:
-affiliations:
-description: A blue dragonborn barbarian who enlarges in combat and wields deadly lightning breath
-title: Background
+status: []
+affiliations: []
 ---
 # Background
 
