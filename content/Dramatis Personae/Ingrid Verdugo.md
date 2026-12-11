@@ -1,10 +1,12 @@
 ---
-tags:
-  - Party
 aliases:
   - Ingrid
+title: Ingrid Verdugo
 description: An enigmatic Bladesinger who spent the last three years in Icewind Dale
-title: Summary
+tags:
+  - Party
+status: []
+affiliations: []
 ---
 # Summary
 
