@@ -16,7 +16,8 @@ content:
     label: Dramatis Personae
     type: collection
     path: content/Dramatis Personae
-    exclude: asmodeus.md
+    exclude: 
+      - asmodeus.md
     fields:
       - name: title
         type: string
