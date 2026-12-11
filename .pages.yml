@@ -1,0 +1,108 @@
+media:
+  input: content/media
+  output: /media
+settings:
+  content:
+    merge: true
+content:
+  - name: adventure-log
+    label: Adventure Log
+    type: collection
+    path: content/Adventure Log
+  - name: dramatis-personae
+    label: Dramatis Personae
+    type: collection
+    path: content/Dramatis Personae
+    fields:
+      - name: kind
+        type: string
+      - name: description
+        type: string
+      - name: tags
+        type: string
+        list: true
+      - name: location
+        type: string
+      - name: acquaintance
+        type: string
+        list: true
+      - name: adversary
+        type: string
+        list: true
+      - name: status
+        type: string
+        list: true
+      - name: affiliations
+        type: string
+        list: true
+      - name: body
+        type: rich-text
+  - name: factions
+    label: Factions
+    type: collection
+    path: content/Factions
+    fields:
+      - name: aliases
+        type: string
+        list: true
+      - name: affiliations
+        type: string
+        list: true
+      - name: location
+        type: string
+        list: true
+      - name: adversary
+        type: string
+        list: true
+      - name: body
+        type: rich-text
+  - name: handouts
+    label: Handouts
+    type: collection
+    path: content/Handouts
+  - name: locations
+    label: Locations
+    type: collection
+    path: content/Locations
+    fields:
+      - name: aliases
+        type: string
+        list: true
+      - name: body
+        type: rich-text
+  - name: lore
+    label: Lore
+    type: collection
+    path: content/Lore
+    fields:
+      - name: aliases
+        type: string
+        list: true
+      - name: tags
+        type: string
+        list: true
+      - name: description
+        type: string
+      - name: title
+        type: string
+      - name: body
+        type: rich-text
+  - name: home
+    label: Home
+    type: file
+    path: content/index.md
+    fields:
+      - name: title
+        type: string
+      - name: socialImage
+        type: string
+      - name: body
+        type: rich-text
+  - name: primer
+    label: Icewind Dale - A Primer
+    type: file
+    path: content/Icewind Dale - A Primer.md
+  - name: table-rules
+    label: Table Rules
+    type: file
+    path: content/Table Rules.md
