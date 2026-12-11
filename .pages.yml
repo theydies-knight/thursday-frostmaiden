@@ -17,7 +17,7 @@ content:
     type: collection
     path: content/Dramatis Personae
     fields:
-      - name: name
+      - name: title
         type: string
       - name: kind
         type: string
@@ -28,12 +28,6 @@ content:
         list: true
       - name: location
         type: string
-      - name: acquaintance
-        type: string
-        list: true
-      - name: adversary
-        type: string
-        list: true
       - name: status
         type: string
         list: true
@@ -47,6 +41,8 @@ content:
     type: collection
     path: content/Factions
     fields:
+      - name: title
+        type: string
       - name: aliases
         type: string
         list: true
@@ -70,6 +66,8 @@ content:
     type: collection
     path: content/Locations
     fields:
+      - name: title
+        type: string
       - name: aliases
         type: string
         list: true
@@ -80,6 +78,8 @@ content:
     type: collection
     path: content/Lore
     fields:
+      - name: title
+        type: string
       - name: aliases
         type: string
         list: true
