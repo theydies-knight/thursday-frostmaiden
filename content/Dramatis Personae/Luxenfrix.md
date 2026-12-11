@@ -1,12 +1,15 @@
 ---
-tags:
-  - Party
 aliases:
   - Lux
   - Luxenfrix
-affiliations:
-description: A stoic white dragonborn paladin bound to redemption, shielding allies with unyielding resilience
-title: Summary
+title: Luxenfrix
+description: >-
+  A stoic white dragonborn paladin bound to redemption, shielding allies with
+  unyielding resilience
+tags:
+  - Party
+status: []
+affiliations: []
 ---
 # Summary
 
