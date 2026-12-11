@@ -17,7 +17,7 @@ content:
     type: collection
     path: content/Dramatis Personae
     fields:
-      - name: title
+      - name: name
         type: string
       - name: kind
         type: string
