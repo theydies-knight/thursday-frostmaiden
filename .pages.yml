@@ -9,11 +9,16 @@ content:
     label: Adventure Log
     type: collection
     path: content/Adventure Log
+    fields:
+      - name: title
+        type: string
   - name: dramatis-personae
     label: Dramatis Personae
     type: collection
     path: content/Dramatis Personae
     fields:
+      - name: title
+        type: string
       - name: kind
         type: string
       - name: description
