@@ -1,6 +1,6 @@
 ---
 title: Black Skies, White Snow, Grey Choices
-datre: 2026-12-10
+date: 2026-12-10
 description: The brawl inside Caer-Dineval’s abandoned inn raged into the late hours of Icewind Dale’s endless night.
 tags: Adventure
 ---
