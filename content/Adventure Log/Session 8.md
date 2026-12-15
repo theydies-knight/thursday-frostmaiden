@@ -1,6 +1,7 @@
 ---
 title: Black Skies, White Snow, Grey Choices
 description: The brawl inside Caer-Dineval’s abandoned inn raged into the late hours of Icewind Dale’s endless night.
+tags: adventure
 ---
 # Black Skies, White Snow, Grey Choices
 
