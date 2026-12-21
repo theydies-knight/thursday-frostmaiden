@@ -1,6 +1,6 @@
 ---
 date: 2026-10-29
-title: Pierce the Veil
+title: Summary
 tags:
   - Adventure
 ---
@@ -44,12 +44,12 @@ Both Niam and Io are struggling with the transition from adventurers to executio
 
 > [!cite] Moment
 > **Niam felt the soul-bleaching onset of Auril's nightly spell casting over the dale.**
-> 
+>
 > *With a 21 Arcana check at dusk, Niam sensed the goddess stirring up her magic, dropping the temperature to a bone-bleaching cold right before Sephek Kaltro walked through the tavern doors.*
 
 > [!cite] Moment
 > **Sephek Kaltro revealed his glowing blue eyes and summoned ice mephits from the blizzard.**
-> 
+>
 > *When pressed by Io about how he survives without winter clothes, Sephek admitted to having a literal "cold heart" before springing an ambush on the split party.*
 
 # Scenes

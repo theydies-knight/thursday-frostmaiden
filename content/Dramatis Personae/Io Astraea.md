@@ -1,7 +1,7 @@
 ---
 aliases:
   - Io
-title: Io Astraea
+title: Summary
 description: >-
   A sheltered twilight cleric seeking belonging who channels starlight and
   divine lunar protection

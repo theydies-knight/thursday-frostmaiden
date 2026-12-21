@@ -1,5 +1,5 @@
 ---
-title: A Prayer for Warmth
+title: A Prayer for Warmth in the Endless Winter
 date: 2026-10-22
 tags:
   - Adventure

@@ -1,5 +1,5 @@
 ---
-title: To Burn With No Heat
+title: Summary
 date: 2026-11-12
 tags:
   - Adventure
@@ -27,17 +27,18 @@ Arriving at the Sifter's Pan, the party presented Sephek's bagged head to Hlin T
 > [!note]
 > "All for the greater harvest."
 > -- Baaa Hamut
-> 	*Uttered as Baaa gave Niam unblinking telepathic encouragement, filling the air with the sensory stench of manure and dry straw.*
+> *Uttered as Baaa gave Niam unblinking telepathic encouragement, filling the air with the sensory stench of manure and dry straw.*
 
 > [!note]
 > **Niam felt an eclipse cast across his soul as Lathander hid his light following the gruesome interrogation.**
 > 
+
 *Triggered by Niam's repeated use of acid claws and restorative healing spells to endlessly torture the bound merchant Torrga.*
 
 > [!note]
 > "You do know that I'm not an innocent, right? Just because I grew up very cloistered does not mean I am naive."
 > - Io Astraea
-> 
+>
 > *Said while hurriedly clutching two trashy fantasy romance novels in a shop's back room, blushing bright pink to the tips of her ears.*
 
 # Scenes

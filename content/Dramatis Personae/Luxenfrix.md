@@ -2,7 +2,7 @@
 aliases:
   - Lux
   - Luxenfrix
-title: Luxenfrix
+title: Summary
 description: >-
   A stoic white dragonborn paladin bound to redemption, shielding allies with
   unyielding resilience

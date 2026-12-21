@@ -1,5 +1,5 @@
 ---
-title: Before We Begin...
+title: Session Zero
 date: 2026-10-01
 tags:
   - Adventure
@@ -36,27 +36,27 @@ These six souls — a wizard, a druid, a cleric, a satyr, a barbarian, and a pal
 
 > [!NOTE]
 > "Need to soften your husband's scaly feet? Prestidigitate." — GM
-> 
+>
 > *Jojo's increasingly absurd examples of Prestidigitation's real-world uses, landing on a reference from The Help.*
 
 > [!NOTE]
 > "I'm not the best, but if you could throw a coin my way, I'd appreciate it. And don't mind this accent. It's a work in progress. It'll probably shift." — Niam Sol
-> 
+>
 > *Niam's first in-character introduction in the tavern, casually breaking the fourth wall about his accent mid-character.*
 
 > [!NOTE]
 > **Io ignores Niam entirely and crouches to falcon eye-level, offering her cup of wine to Teallach the fiery familiar and saying *'Easy now. There's still a little light left. Drink, you'll feel better.'***
-> 
+>
 > *Io's first instinct upon entering the tavern was to comfort the most downtrodden soul — which turned out to be a flaming bird.*
 
 > [!NOTE]
 > "I am the mightiest. Whatever is beneath me, I can eat." — Ji-rah
-> 
+>
 > *Ji-rah defending his habit of eating predators despite Niam's repeated warnings about his stomach acid.*
 
 > [!NOTE]
 > **A blistering supernatural wind bursts the tavern doors open, extinguishing every fire in the room. The party looks up to see Auril, the Frostmaiden, flying across the black sky on her massive white roc, casting her nightly spell of eternal winter.**
-> 
+>
 > *The first glimpse of the campaign's primary antagonist, felt as a bone-deep cold that even Niam's wildfire could not fully resist.*
 
 ## Scenes
