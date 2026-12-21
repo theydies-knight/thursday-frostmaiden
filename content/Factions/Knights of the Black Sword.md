@@ -1,4 +1,5 @@
 ---
+title: Knights of the Black Sword
 aliases:
   - Black Swords
 affiliations:
@@ -7,4 +8,5 @@ affiliations:
   - "[[Huawar Mulphoon]]"
 location:
   - "[[Caer-Dineval]]"
+adversary: []
 ---

@@ -1,10 +1,10 @@
 ---
+title: Chardalyn
 aliases:
   - chardalyn
 tags:
   - Resource
 description: A crystal-like ore susceptible to outer planar influence.
-title:
 ---
 # Chardalyn: a History
 
