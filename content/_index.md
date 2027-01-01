@@ -3,15 +3,16 @@ title: Campaign Index (Agent Manifest)
 unlisted: true
 ---
 # Icewind Dale: No One's Coming — Index
-- **Latest Session:** `Adventure Log/Session 9.md` (To Have a Caer) — Inside Caer-Dineval; Niam (spider) in gatehouse rafters; Avarice vanished past *See Invisibility*.
+- **Latest Session:** `Adventure Log/Session 10.md` (Two Goddesses and a Goat) — Split mid-combat inside Caer-Dineval; Huarwar manacled in 2F armory (amulet tossed off cliff), Ji-rah bisected Speaker's door guard, Baaa running *Dancing Lights* distraction downstairs.
 
 ## Active Threads
-- Rescue Huarwar Mulphoon: Cora's son guards 2F gatehouse in cult robes; Niam eavesdropping above.
-- Free Speaker Crannoc Siever: Locked upstairs by Knights of the Black Sword (not sick).
-- Protect Alassar Sulmander & Mere: Kennel boy & maid; Alassar plans to hide Mere in kennels.
-- Lady Avarice & Gargoyles: Invisible archmage prowling nearby; 2 living gargoyles on towers.
-- Hethyl Arkorran: Dying soothsayer upstairs who foretold party's arrival.
-- Levistus's Recruitment Trap: Rescue bargains bound by corrupting chardalyn amulets.
+- Mid-Combat Inside The Caer: Gatehouse fanatic trapped by *Compelled Duel* (*Spiritual Weapon* on Niam); Ji-rah outside Crannoc's door (guard slain).
+- Rescue Huarwar Mulphoon: Manacled in 2F armory with *Sanctuary*, amulet thrown off cliff; wooden ring resists corruption, needs divine intervention to fully cure.
+- Free Speaker Crannoc Siever: Locked upstairs; Mere confirmed location before preparing to flee.
+- Xardorok Sunblight & Asmodeus: Hethyl warned Sunblight/duergar are collecting chardalyn for Asmodeus; attacking too soon is fatal.
+- Io's Dual Claim Crisis: Hethyl claimed both Selûne and Auril laid claim to Io at birth; Io shook it off in tears (Niam vowed to circle back).
+- Protect Alassar Sulmander & Mere: Alassar harnessing sled dogs; Mere packed saddlebag to escape.
+- Lady Avarice & Gargoyles: Physically left Speaker's Den (not invisible); 2 living gargoyles on towers.
 - Unaccounted Duergar & Pier Signal: 1 duergar left unconscious by Ji-rah; pier signal pending.
 
 ## PCs (`Dramatis Personae/`)
@@ -23,7 +24,8 @@ unlisted: true
 - [[Niam Sol]] | `Dramatis Personae/Niam Sol.md` | PC — Druid (spider form in gatehouse rafters).
 
 ## NPCs & Deities (`Dramatis Personae/`)
-- Caer-Dineval Cult: [[Avarice]] (albino tiefling wizard), [[Kadroth]] (cult leader, cowed by Avarice).
+- Caer-Dineval Cult: [[Avarice]] (albino tiefling wizard; left Speaker's Den), [[Kadroth]] (cult leader, cowed by Avarice), [[Hethyl Arkorran]] (blind dying dwarf soothsayer), [[Huarwar Mulphoon]] (Cora's son; manacled in armory, amulet removed), [[Touche]] (Kadroth's friendly black cat).
+- Duergar / Sunblight: [[Xardorok Sunblight]] (gathering chardalyn; Hethyl warned of ruin).
 - Ten-Towns NPCs: [[Beldora]] (Bryn Shander), [[Cora Mulphoon]] (Bremen), [[Elza]] (Bryn Shander), [[Garn the Hammer]] (Bryn Shander), [[Hlin Trollbane]] (Bremen), [[Jestin Hunrae]] (Targos), [[Naerth Maxildanarr]] (Targos), [[Old MacDonald]], [[Scramsax]] (Bryn Shander), [[Sephek Kaltro]] (slain; head bagged), [[Torrga Icevein]].
 - Deities/Powers: [[Amaunator]], [[Asmodeus]], [[Auril, the Frostmaiden]], [[Lathander]], [[Levistus]], [[Selûne]].
 
