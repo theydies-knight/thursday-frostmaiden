@@ -59,7 +59,7 @@ tags:
 ## Scene Breakdown
 
 ### Moose Stew and Morale at The Uphill Climb
-Roark boiled Ji-rah's donated moose bones into rich marrow stew while Io purified stale bread and tubers as a ritual. Niam switched to a lively summer ballad, Baaa and Io staged a steamy romance reading with *Prestidigitation*, and grateful locals shared key rumors: sick/secluded Speaker [[Crannoc Siever]], Knights of the Black Sword and a mystery mage in the Caer, Cora's son entering the castle with 2 cultists, ferry saboteurs, prowling duergar, monthly full-moon food sacrifices to Auril, and candlelight inside Dinev's Rest.
+Roark boiled Ji-rah's donated moose bones into rich marrow stew while Io purified stale bread and tubers as a ritual. Niam switched to a lively summer ballad, Baaa and Io staged a steamy romance reading with *Prestidigitation*, and grateful locals shared key rumors: sick/secluded Speaker Crannoc Siever, Knights of the Black Sword and a mystery mage in the Caer, Cora's son entering the castle with 2 cultists, ferry saboteurs, prowling duergar, monthly full-moon food sacrifices to Auril, and candlelight inside Dinev's Rest.
 
 > [!abstract]- Full Combat & Roll Log
 > - **Perception:** Io & Niam both rolled Nat 20s (spotting empty bar, watered broth, ferry talk).

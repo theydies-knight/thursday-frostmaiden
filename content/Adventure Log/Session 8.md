@@ -21,13 +21,13 @@ description: The brawl inside Caer-Dineval’s abandoned inn raged into the late
 
 ## Story Summary
 
-**Moonlight and bagpipes.** Resuming Round 3 inside Dinev's Rest, 4 Sunblight duergar pressed **"No One's Coming."** [[Ji-rah]] met his giant foe head-on, [[Luxenfrix]] dropped a wounded dwarf without divine magic, and [[Io Astraea|Io]] vaporized another under *Moonbeam* through the roof. [[Baaa Hamut|Baaa]] closed the fight blowing "Twinkle, Twinkle, Little Star" on bagpipes, flattening the last active warrior with wrought-iron musical notes.
+**Moonlight and bagpipes.** Resuming Round 3 inside Dinev's Rest, 4 Sunblight duergar pressed **"No One's Coming."** Ji-rah met his giant foe head-on, [[Luxenfrix]] dropped a wounded dwarf without divine magic, and Io vaporized another under *Moonbeam* through the roof. Baaa closed the fight blowing "Twinkle, Twinkle, Little Star" on bagpipes, flattening the last active warrior with wrought-iron musical notes.
 
 **Interrogation and a warring aurora.** The final survivor surrendered to [[Niam Sol|Niam]]'s manacles. With Ji-rah translating Dwarvish, he revealed they served Chieftain Xardorok of the Sunblight clan—waiting for a signal to seize the pier independently of the Knights of the Black Sword. When Niam tried to slit his throat, Io stopped him, took the sickle, faltered, and collapsed unconscious as [[Selûne]]'s warmth flickered out in a vision of a freezing lake under a warring aurora.
 
 **Sickles and tunnels.** As Io woke cold at heart, Baaa placed a flower in her braid—then picked up Niam's sickle and beheaded the captive to the phantom tune of Old MacDonald's fiddle. Ji-rah pried up floor tiles to collapse a permafrost tunnel beneath the inn, deliberately leaving the unconscious duergar from Round 2 behind to face the cold.
 
-**Chardalyn leverage.** Looting yielded 42 gp (each tooth-tested by Baaa), mundane gear, and a small box of black [[Chardalyn]] that Baaa claimed. Connecting town gossip, Io and Niam saw a wedge to trade entry into the Caer. Drained of magic, they returned to [[The Uphill Climb]] for a free long rest from Roark.
+**Chardalyn leverage.** Looting yielded 42 gp (each tooth-tested by Baaa), mundane gear, and a small box of black Chardalyn that Baaa claimed. Connecting town gossip, Io and Niam saw a wedge to trade entry into the Caer. Drained of magic, they returned to [[The Uphill Climb]] for a free long rest from Roark.
 
 ## Memorable Moments
 
@@ -84,7 +84,7 @@ Ji-rah sat on the unconscious duergar while translating Dwarvish. Blinding glare
 
 ### Plotting at The Uphill Climb
 
-Realizing Caer-Dineval's Knights of the Black Sword might trade access for duergar chardalyn—and out of spell slots for *Locate Object*—the party returned to [[The Uphill Climb]] for a free long rest from Roark.
+Realizing Caer-Dineval's Knights of the Black Sword might trade access for duergar chardalyn—and out of spell slots for *Locate Object*—the party returned to The Uphill Climb for a free long rest from Roark.
 
 > [!abstract]- Full Combat & Roll Log
 > - **Insight checks:** Io 25 · Niam 22 · Baaa 8 (linked duergar hatred + chardalyn leverage).

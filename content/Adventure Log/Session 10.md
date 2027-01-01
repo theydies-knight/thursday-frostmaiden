@@ -13,46 +13,46 @@ description: Inside Caer-Dineval, the party splits Ocean's 11–style—sabotagi
 ## Active Threads
 
 - **Mid-Combat Inside The Caer:** Paused at end of Round 2. The gatehouse cultist fanatic is trapped within 30 ft by *Compelled Duel* with an icy *Spiritual Weapon* chasing Niam; Ji-rah stands over a dead guard outside Speaker [[Crannoc Siever]]'s door.
-- **Free Speaker [[Crannoc Siever]]:** Still imprisoned upstairs in the inner keep. Mere confirmed his location before readying to slip out with Alassar.
+- **Free Speaker Crannoc Siever:** Still imprisoned upstairs in the inner keep. Mere confirmed his location before readying to slip out with Alassar.
 - **Save [[Huarwar Mulphoon]]:** Manacled in the 2F gatehouse armory under *Sanctuary* (and fading *Hold Person*), **chardalyn amulet tossed off the south cliff**. His father's wooden ring holds back the corruption, which requires **divine intervention** beyond the party's current power to fully break.
 - **[[Xardorok Sunblight]] & [[Asmodeus]]'s Plot:** [[Hethyl Arkorran]] warned that Asmodeus is using duergar—led by Sunblight, who is collecting chardalyn—to bring ruin to Ten-Towns. Confronting him too soon will end the party's story.
-- **Io's Dual Claim Crisis:** [[Hethyl Arkorran]] declared that both [[Selûne]] *and* [[Auril, the Frostmaiden|Auril]] laid claim to [[Io Astraea|Io]] at birth—shattering Io's composure. Niam noticed her crying and promised to circle back.
+- **Io's Dual Claim Crisis:** Hethyl Arkorran declared that both [[Selûne]] *and* [[Auril, the Frostmaiden|Auril]] laid claim to [[Io Astraea|Io]] at birth—shattering Io's composure. Niam noticed her crying and promised to circle back.
 - **Evacuate Alassar Sulmander & Mere:** Alassar is harnessing the kennel dogs to flee; Mere packed a small saddlebag to escape with him. Ji-rah urged them to take each other and the dogs.
 - **Lady [[Avarice]]'s Disappearance:** Io's *See Invisibility* confirmed Avarice did **not** turn invisible in the Speaker's Den—she actually left the room. Her whereabouts remain unknown.
 - **Kadroth & His Ring of Keys / Unaccounted Duergar:** [[Kadroth]] stormed off to his office; the party hasn't confronted him yet. 1 unconscious duergar left behind in Dinev's Rest remains unaccounted for.
 
 ## Story Summary
 
-**Sabotage in the rafters.** Overhead in the gatehouse, [[Niam Sol|Niam]] overheard two cultists confirm [[Huarwar Mulphoon]]'s fast-tracked initiation via a bargain made while freezing to death. Slipping through cracks into the armory, Niam shifted back, pocketed **6 flasks of alchemist's fire**, stole the unstrung bow wire, and shaved the fletching off ~50 arrows per quiver. Once Huarwar was alone, Niam realized via *Arcana* that chardalyn corruption required divine intervention—only the wooden ring kept Huarwar grounded. Catching him silent via *Message*, Niam locked him in *Hold Person*, hauled him into the armory, manacled him, and **flung his chardalyn amulet off the south cliff**.
+**Sabotage in the rafters.** Overhead in the gatehouse, [[Niam Sol|Niam]] overheard two cultists confirm Huarwar Mulphoon's fast-tracked initiation via a bargain made while freezing to death. Slipping through cracks into the armory, Niam shifted back, pocketed **6 flasks of alchemist's fire**, stole the unstrung bow wire, and shaved the fletching off ~50 arrows per quiver. Once Huarwar was alone, Niam realized via *Arcana* that chardalyn corruption required divine intervention—only the wooden ring kept Huarwar grounded. Catching him silent via *Message*, Niam locked him in *Hold Person*, hauled him into the armory, manacled him, and **flung his chardalyn amulet off the south cliff**.
 
-**Two goddesses and a warning.** Downstairs, the party confirmed [[Avarice]] had genuinely vanished—not turned invisible—and split *Ocean's 11*–style. In the upper keep, [[Io Astraea|Io]] stumbled into [[Kadroth]]'s bedroom, befriended his black cat **[[Touche]]**, and found a **Potion of Healing**. Next door, dying blind dwarven soothsayer **[[Hethyl Arkorran]]** rocked beside untouched knucklehead trout stew and rattled Io to her core: proclaiming both [[Selûne]] and [[Auril, the Frostmaiden|Auril]] claim her, and warning that **[[Xardorok Sunblight]]** and [[Asmodeus]]'s duergar will destroy Ten-Towns unless stopped—though striking too soon means death.
+**Two goddesses and a warning.** Downstairs, the party confirmed Avarice had genuinely vanished—not turned invisible—and split *Ocean's 11*–style. In the upper keep, Io stumbled into Kadroth's bedroom, befriended his black cat **[[Touche]]**, and found a **Potion of Healing**. Next door, dying blind dwarven soothsayer **Hethyl Arkorran** rocked beside untouched knucklehead trout stew and rattled Io to her core: proclaiming both Selûne and Auril claim her, and warning that **Xardorok Sunblight** and Asmodeus's duergar will destroy Ten-Towns unless stopped—though striking too soon means death.
 
-**Rave in the courtyard.** Outside, [[Ji-rah]] checked the kennels—learning the cult is too broke for horses while Alassar harnessed sled dogs—and bumped into Mere with a packed escape bag before heading upstairs to pet [[Touche]] and find Speaker [[Crannoc Siever]]'s door. Meanwhile, **[[Baaa Hamut|Baaa]]** turned *Dancing Lights* into tiny, fluffy chibi sheep and led cultists across the courtyard into the gatehouse for a mulled-wine dance party, keeping the portcullis distraction humming with rave flow-arts.
+**Rave in the courtyard.** Outside, [[Ji-rah]] checked the kennels—learning the cult is too broke for horses while Alassar harnessed sled dogs—and bumped into Mere with a packed escape bag before heading upstairs to pet Touche and find Speaker Crannoc Siever's door. Meanwhile, **[[Baaa Hamut|Baaa]]** turned *Dancing Lights* into tiny, fluffy chibi sheep and led cultists across the courtyard into the gatehouse for a mulled-wine dance party, keeping the portcullis distraction humming with rave flow-arts.
 
 **Shattered stealth and bisected guards.** Rejoining Niam, a tear-streaked Io deflected questions (*"Chardalyn makes people say strange things"*) and warded Huarwar with *Sanctuary*—just as [[Luxenfrix]]'s clanking armor alerted the returning gatehouse fanatic. Initiative erupted on both sides of the keep: Luxenfrix slammed the fanatic with a *Divine Smite* dagger and chained him with *Compelled Duel*, Niam lobbed fire as an icy *Spiritual Weapon* swung back, and upstairs outside Crannoc's door, Ji-rah gave the guard one chance to walk away—then raged and **bisected him on a crit**, leaving his greataxe wedged in the brickwork as the kitchen goats felt the tremor below.
 
 ## Memorable Moments
 
-> [!quote] [[Hethyl Arkorran]] — *prophesying to [[Io Astraea|Io]]*
+> [!quote] Hethyl Arkorran — *prophesying to Io*
 > "And no one can see that you are claimed by two goddesses... The Frostmaiden has also laid claim to you upon your birth."
 >
 > *Sending Io into a quiet panic attack against the door with lavender oil and tears—right before Niam saw straight through her deflection.*
 
 > [!example] Baaa's Chibi-Sheep Rave
-> Rolling **26**, **25**, and **21** on back-to-back Performance checks, [[Baaa Hamut|Baaa]] juggled Harvest Moon–fluffy *Dancing Lights* sheep with hooves and horns, lured cultists off the courtyard into the gatehouse for mulled wine, and kicked off an impromptu flow-arts rave to cover the whole heist.
+> Rolling **26**, **25**, and **21** on back-to-back Performance checks, Baaa juggled Harvest Moon–fluffy *Dancing Lights* sheep with hooves and horns, lured cultists off the courtyard into the gatehouse for mulled wine, and kicked off an impromptu flow-arts rave to cover the whole heist.
 
-> [!quote] [[Ji-rah]] — *to the trembling guard outside Crannoc's door*
+> [!quote] Ji-rah — *to the trembling guard outside Crannoc's door*
 > "I don't know why all of you fanatics insist on wanting to meet your god so early, but I will gladly introduce you."
 >
 > *Followed immediately by a Reckless Attack **critical hit** that literally split the 9-HP cultist in two and jammed Ji-rah's greataxe into the stone wall.*
 
-> [!quote] [[Luxenfrix]] — *casting Compelled Duel on the fleeing fanatic*
+> [!quote] Luxenfrix — *casting Compelled Duel on the fleeing fanatic*
 > *"Where do you think you're going? I don't think so."*
 >
 > *Delivering florid insults about the fanatic's mother to trap him within 30 ft before he could raise the alarm.*
 
 > [!example] Ocean's 11 in Caer-Dineval
-> While Niam stripped the armory, manacled Huarwar, and yeeted his amulet off a cliff, Io befriended Kadroth's cat [[Touche]], Ji-rah bonded with Alassar and Mere (and also stretched [[Touche]]), Luxenfrix smelled *too much knucklehead trout* in the kitchen, and Baaa ran a literal diversion rave below.
+> While Niam stripped the armory, manacled Huarwar, and yeeted his amulet off a cliff, Io befriended Kadroth's cat Touche, Ji-rah bonded with Alassar and Mere (and also stretched Touche), Luxenfrix smelled *too much knucklehead trout* in the kitchen, and Baaa ran a literal diversion rave below.
 
 ## Scene Breakdown
 
@@ -65,7 +65,7 @@ Niam listened from the rafters as Huarwar and another fanatic discussed Huarwar'
 
 ### Planning Downstairs & Scouting the Keep
 
-Downstairs, the party debated their next move. Insight checks couldn't rule out a trap, but the cult seemed to view them as potential *partners* rather than instant sacrifices. Io confirmed *See Invisibility* showed Avarice had physically left, not turned invisible. Luxenfrix wandered into the fish-reeked kitchen (meeting a portly cook and **2** happy milk goats), then followed Io upstairs. Outside, Ji-rah checked the kennel (finding Alassar harnessing sled dogs; no horses due to cult poverty), met Mere with a packed saddlebag, and learned Speaker [[Crannoc Siever]] was guarded upstairs.
+Downstairs, the party debated their next move. Insight checks couldn't rule out a trap, but the cult seemed to view them as potential *partners* rather than instant sacrifices. Io confirmed *See Invisibility* showed Avarice had physically left, not turned invisible. Luxenfrix wandered into the fish-reeked kitchen (meeting a portly cook and **2** happy milk goats), then followed Io upstairs. Outside, Ji-rah checked the kennel (finding Alassar harnessing sled dogs; no horses due to cult poverty), met Mere with a packed saddlebag, and learned Speaker Crannoc Siever was guarded upstairs.
 
 > [!abstract]- Full Combat & Roll Log
 > - **Party (Insight):** Middling rolls — couldn't rule out traps, sensed cult saw party as useful partners.
@@ -73,14 +73,14 @@ Downstairs, the party debated their next move. Insight checks couldn't rule out 
 
 ### Touche, a Potion, and Hethyl's Prophecy
 
-Guided by Niam's *Message*, Io explored the upper inner keep. In Kadroth's well-appointed bedroom, she scritched his friendly black cat **[[Touche]]** (just a normal cat, not a familiar) and turned up a **Potion of Healing**. Next door, blind dying dwarf **[[Hethyl Arkorran]]** unveiled Io's dual-goddess claim ([[Selûne]] + [[Auril, the Frostmaiden|Auril]]) and warned of **[[Xardorok Sunblight]]** and [[Asmodeus]]'s duergar plot. Io fled in tears, hiding her distress behind lavender oil and a shaky *Deception* check.
+Guided by Niam's *Message*, Io explored the upper inner keep. In Kadroth's well-appointed bedroom, she scritched his friendly black cat **Touche** (just a normal cat, not a familiar) and turned up a **Potion of Healing**. Next door, blind dying dwarf **Hethyl Arkorran** unveiled Io's dual-goddess claim (Selûne + Auril) and warned of **Xardorok Sunblight** and Asmodeus's duergar plot. Io fled in tears, hiding her distress behind lavender oil and a shaky *Deception* check.
 
 > [!abstract]- Full Combat & Roll Log
 > - **Io:** *Perception* **10** (bedroom looked recently appointed & nicer than rest of keep) · *Investigation* **18** (rolled 19, -1) → bonus table rolls (`d4=2`, `d6=1`, `d100=27`) = **Potion of Healing** · *Deception* **12** (hiding distress; beaten by passive Perception/Insight of Baaa [13], Ji-rah, Luxenfrix, and Niam).
 
 ### Chibi Sheep & Clanking Armor
 
-Outside, **[[Baaa Hamut|Baaa]]** noticed the portcullis had been left open and cast *Dancing Lights* shaped like fluffy round sheep, juggling them with horns and hooves to draw cultists across the courtyard. Upstairs, Niam spotted Io's tear-stained face and vowed to circle back later. The trio crept into the gatehouse armory—Io gliding silently, Luxenfrix clanking loudly enough to pull the returning cultist fanatic straight back into initiative.
+Outside, **Baaa** noticed the portcullis had been left open and cast *Dancing Lights* shaped like fluffy round sheep, juggling them with horns and hooves to draw cultists across the courtyard. Upstairs, Niam spotted Io's tear-stained face and vowed to circle back later. The trio crept into the gatehouse armory—Io gliding silently, Luxenfrix clanking loudly enough to pull the returning cultist fanatic straight back into initiative.
 
 > [!abstract]- Full Combat & Roll Log
 > - **Baaa:** *Performance* **26** (18 + 6 + 2 from d4 bonus; **+1 free story point** from GM).
@@ -100,7 +100,7 @@ Combat split across both levels (with Baaa running non-combat distraction checks
 >   - **Luxenfrix:** Moved in, threw *Dagger* vs. Fanatic → **hit (6 piercing)** · *Divine Smite* → **hit (10 radiant)** (*-1 1st-lvl slot*; fixed accidental double-cast).
 >   - **Niam:** *Sorcerous Burst* (fire) vs. Fanatic → **hit (3 fire)** · Repositioned to watch doorway.
 >   - **Fanatic:** Bonus Action *Spiritual Weapon* (icy trident) vs. Luxenfrix → **miss** · Fled through doorway.
->   - **Io:** *Religion* **25** (free check; confirmed wooden ring holds back corruption, needs divine intervention) · Cast *Sanctuary* on Huarwar (ended *See Invisibility*) · Drew [[Moon-Touched Shortsword]].
+>   - **Io:** *Religion* **25** (free check; confirmed wooden ring holds back corruption, needs divine intervention) · Cast *Sanctuary* on Huarwar (ended *See Invisibility*) · Drew Moon-Touched Shortsword.
 >   - **Huarwar:** Charisma save (rolled hidden; GM ruled passed at end of Round 2 after Ji-rah's crit).
 >   - **Baaa:** *Performance* **25** (19 + 6) → lured more guards into gatehouse drinking mulled wine.
 > - **Round 2 — Speaker's Door:**

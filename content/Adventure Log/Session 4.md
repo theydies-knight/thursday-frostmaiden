@@ -21,7 +21,7 @@ tags:
 
 ## Story Summary
 
-**Two fronts in the blizzard.** Outside the Northlook, [[Baaa Hamut|Baaa]], [[Luxenfrix]], and [[Ingrid Verdugo|Ingrid]] burst from the inn to reinforce [[Niam Sol|Niam]] against [[Torrga Icevein]] and 4 armed thugs. Baaa immediately bleated an *Eldritch Blast* of physical "E-I-E-I-O" letters that crushed a bandit into hay. Niam summoned his Wildfire Spirit, Luxenfrix cleaved a bandit in two, and Ingrid finished the last thugs with *Magic Missile*.
+**Two fronts in the blizzard.** Outside the Northlook, [[Baaa Hamut|Baaa]], [[Luxenfrix]], and [[Ingrid Verdugo|Ingrid]] burst from the inn to reinforce [[Niam Sol|Niam]] against Torrga Icevein and 4 armed thugs. Baaa immediately bleated an *Eldritch Blast* of physical "E-I-E-I-O" letters that crushed a bandit into hay. Niam summoned his Wildfire Spirit, Luxenfrix cleaved a bandit in two, and Ingrid finished the last thugs with *Magic Missile*.
 
 **Kaiju rage and moonbeam.** To the north, an ice mephit dropped *Fog Cloud* while [[Sephek Kaltro]] slashed [[Ji-rah]] and *Misty Stepped* through the mist. Bloodshed triggered Ji-rah's giant lightning rage—swelling to Large size to cleave mephits and fire lightning breath. [[Io Astraea|Io]] held concentration on *Moonbeam* through brutal slashes; when crystalline frost deflected her *Command*, she realized Auril directly powered Sephek.
 

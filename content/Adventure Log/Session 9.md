@@ -23,11 +23,11 @@ description: Armed with a cache of Chardalyn, the party is far from delighted to
 
 ## Story Summary
 
-![[Session 9-1797858692302.webp|750x501]]**Cold words before the climb.** Leaving [[The Uphill Climb]] with duergar [[Chardalyn]] as a Trojan horse, [[Niam Sol|Niam]] and [[Luxenfrix]] pushed for bloodshed readiness while [[Io Astraea|Io]] accused them of inviting disaster before giving peace a chance—marching uphill ahead as [[Ji-rah]] trailed the "bright thing in the dark." At the cliffside keep, sharp eyes spotted 2 living stone gargoyles perched on the minarets before Niam's chardalyn trade pitch convinced the guards to raise the portcullis.
+![[Session 9-1797858692302.webp|750x501]]**Cold words before the climb.** Leaving [[The Uphill Climb]] with duergar [[Chardalyn]] as a Trojan horse, [[Niam Sol|Niam]] and [[Luxenfrix]] pushed for bloodshed readiness while [[Io Astraea|Io]] accused them of inviting disaster before giving peace a chance—marching uphill ahead as Ji-rah trailed the "bright thing in the dark." At the cliffside keep, sharp eyes spotted 2 living stone gargoyles perched on the minarets before Niam's chardalyn trade pitch convinced the guards to raise the portcullis.
 
-**Kennel whispers and spider rafters.** Inside the courtyard, 3 Knights of the Black Sword praised the "duergar slayers," sparking sharp tension as Luxenfrix distracted them with bro-talk. Io cast Subtle *Locate Object* to pinpoint Huarwar's wooden ring overhead, while Niam slipped *Message* to 8-year-old kennel boy **Alassar Sulmander**—learning Speaker [[Crannoc Siever]] is captive upstairs, Huarwar guards the gatehouse, a terrifying wizard woman commands fear, and maid **Mere** labors indoors. Ducking behind stalls, Niam relayed the intel and *Wild Shaped* into a spider.
+**Kennel whispers and spider rafters.** Inside the courtyard, 3 Knights of the Black Sword praised the "duergar slayers," sparking sharp tension as Luxenfrix distracted them with bro-talk. Io cast Subtle *Locate Object* to pinpoint Huarwar's wooden ring overhead, while Niam slipped *Message* to 8-year-old kennel boy **Alassar Sulmander**—learning Speaker Crannoc Siever is captive upstairs, Huarwar guards the gatehouse, a terrifying wizard woman commands fear, and maid **Mere** labors indoors. Ducking behind stalls, Niam relayed the intel and *Wild Shaped* into a spider.
 
-**Levistus's trap.** Pompous red tiefling **Kadroth** emerged to claim the chardalyn, getting slapped on the shoulder by Luxenfrix (*"Don't touch me"*) before enduring an auctioneer pitch backed by [[Baaa Hamut|Baaa]]'s tragic goat bleats. Above in the gatehouse, spider-Niam spotted Huarwar wearing the wooden ring in rich robes and uncovered **[[Levistus]]'s recruitment trap**: rescuing freezing locals in exchange for eternal bondage sealed by corrupting chardalyn amulets.
+**Levistus's trap.** Pompous red tiefling **Kadroth** emerged to claim the chardalyn, getting slapped on the shoulder by Luxenfrix (*"Don't touch me"*) before enduring an auctioneer pitch backed by [[Baaa Hamut|Baaa]]'s tragic goat bleats. Above in the gatehouse, spider-Niam spotted Huarwar wearing the wooden ring in rich robes and uncovered **Levistus's recruitment trap**: rescuing freezing locals in exchange for eternal bondage sealed by corrupting chardalyn amulets.
 
 **Enter Lady Avarice.** Inside the main hall, a black raven heralded **Lady Avarice**—an albino tiefling wizard who crushed Kadroth's ego, credited soothsayer Hethyl for foreseeing their visit, and bore an eerie pale resemblance to Io. Kadroth retreated to his office and assigned a servant tour; Avarice muttered a threat and vanished straight past Io's *See Invisibility*, leaving the Trojan horse squarely inside the belly of the Caer.
 
@@ -58,7 +58,7 @@ description: Armed with a cache of Chardalyn, the party is far from delighted to
 
 ### Cold Words Before the Climb
 
-A sharp debate over violence vs. optimism split the group outside [[The Uphill Climb]]. Io marched uphill ahead with Ji-rah trailing, while Niam, Luxenfrix, and Baaa followed behind.
+A sharp debate over violence vs. optimism split the group outside The Uphill Climb. Io marched uphill ahead with Ji-rah trailing, while Niam, Luxenfrix, and Baaa followed behind.
 
 ### Eyes on the Keep
 

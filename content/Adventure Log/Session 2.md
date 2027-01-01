@@ -15,20 +15,20 @@ tags:
 ## Active Threads
 
 - **Hunting [[Sephek Kaltro]]:** Pinpointed to [[Bryn Shander]]; with [[Torrga Icevein]]'s crew hunkered down at the North Look inn for the storm, Sephek is expected to be prowling the icy streets alone.
-- **Torga's Caravan & Smuggling:** [[Torrga Icevein]] maintains an aggressive trading monopoly with dubious goods; the party must decide whether to neutralize her alongside Sephek or spare her to preserve supply chains.
+- **Torga's Caravan & Smuggling:** Torrga Icevein maintains an aggressive trading monopoly with dubious goods; the party must decide whether to neutralize her alongside Sephek or spare her to preserve supply chains.
 - **The Sacrifice Lotteries:** Human sacrifices in Bryn Shander, [[Targos]], and Easthaven are rigged by corrupt officials taking bribes; Sephek appears to be targeting those who bought their way off the death lists.
 - **Harper Network in Ten-Towns:** [[Niam Sol|Niam]] established contact with [[Beldora]] in Bryn Shander (*"look to the beasts that you cannot slay"*), confirming Zhentarim infiltration in Targos and broader political rot.
 - **Approaching Blizzard:** A heavy snowstorm forecasted by Niam is set to strike Bryn Shander by 9:00 PM, trapping the killer—and the party—inside the walls.
 
 ## Story Summary
 
-**Marching ahead of the storm.** Departing [[Bremen]] with [[Hlin Trollbane]]'s intel on serial killer [[Sephek Kaltro]] and [[Torrga Icevein]]'s caravan, the party skipped costly 6 gp sled dogs and hiked 4 hours in snowshoes to [[Targos]]. There, the gaunt, scarecrow-like shopkeeper [[Jestin Hunrae]] at [[Triglio]] confirmed Torrga and her heat-siphoning bodyguard had departed 90 minutes earlier toward [[Bryn Shander]].
+**Marching ahead of the storm.** Departing [[Bremen]] with [[Hlin Trollbane]]'s intel on serial killer Sephek Kaltro and Torrga Icevein's caravan, the party skipped costly 6 gp sled dogs and hiked 4 hours in snowshoes to Targos. There, the gaunt, scarecrow-like shopkeeper [[Jestin Hunrae]] at [[Triglio]] confirmed Torrga and her heat-siphoning bodyguard had departed 90 minutes earlier toward Bryn Shander.
 
-**Bluffing the gates.** [[Niam Sol|Niam]] read an approaching blizzard in the arctic air due by 9:00 PM, pushing the group into a 2-hour sprint southeast. At Bryn Shander's southwest gate, wary guards suspected Zhentarim ties until [[Io Astraea|Io]] defused the standoff with genuine kindness under cover of a pilgrimage to the sun god's sanctuary.
+**Bluffing the gates.** Niam read an approaching blizzard in the arctic air due by 9:00 PM, pushing the group into a 2-hour sprint southeast. At Bryn Shander's southwest gate, wary guards suspected Zhentarim ties until [[Io Astraea|Io]] defused the standoff with genuine kindness under cover of a pilgrimage to the sun god's sanctuary.
 
 **Divide and conquer.** Inside the fortified capital, [[Ingrid Verdugo|Ingrid]], [[Ji-rah]], [[Baaa Hamut|Baaa]], and [[Luxenfrix]] visited [[Blackiron Blades]], where siblings [[Elza]] and [[Garn the Hammer|Garn]] directed them to the North Look inn where Torrga's caravan bedded down. Meanwhile, Niam and Io headed to the House of the Morning Lord.
 
-**Spies and shooting stars.** Outside the temple, Niam used a secret lute counterpoint to contact undercover [[The Harpers|Harper]] agent [[Beldora]], who warned Sephek would likely prowl alone tonight. Inside, Io donated 10 gp and prayed earnestly to [[Selûne]] and [[Amaunator]], triggering a celestial shooting star that pierced [[Auril, the Frostmaiden|Auril]]'s gloom and pointed toward a cold, malevolent entity in northern Bryn Shander.
+**Spies and shooting stars.** Outside the temple, Niam used a secret lute counterpoint to contact undercover [[The Harpers|Harper]] agent Beldora, who warned Sephek would likely prowl alone tonight. Inside, Io donated 10 gp and prayed earnestly to [[Selûne]] and [[Amaunator]], triggering a celestial shooting star that pierced [[Auril, the Frostmaiden|Auril]]'s gloom and pointed toward a cold, malevolent entity in northern Bryn Shander.
 
 ## Memorable Moments
 
@@ -48,13 +48,13 @@ tags:
 ## Scene Breakdown
 
 ### Scene 1: The Road from Bremen
-The party finished a long rest at the Sifter's Pan in [[Bremen]] with final advice from [[Hlin Trollbane]]. Rejecting 6 gp dog sled rentals, they packed rations, leaned on [[Io Astraea|Io]]'s *Create or Destroy Water* for clean drinking water, and trudged 4 hours through crunchy February sludge on snowshoes to [[Targos]].
+The party finished a long rest at the Sifter's Pan in Bremen with final advice from Hlin Trollbane. Rejecting 6 gp dog sled rentals, they packed rations, leaned on Io's *Create or Destroy Water* for clean drinking water, and trudged 4 hours through crunchy February sludge on snowshoes to Targos.
 
 > [!abstract]- Full Combat & Roll Log
 > - **Freezing march:** Everyone passed DC 5 Constitution saving throws effortlessly.
 
 ### Scene 2: Probing Triglio in Targos
-Arriving around 2:00 PM under pitch-black skies, the party followed [[Baaa Hamut|Baaa]]'s nose for hay and manure to [[Triglio]]. Proprietor [[Jestin Hunrae]] revealed Torrga and her unnervingly cold bodyguard left 90 minutes earlier and explained the rigged sacrifice lotteries across [[Ten-Towns of Icewind Dale|Ten-Towns]]. Sensing a massive blizzard due by 9:00 PM, Niam urged an immediate 2-hour march to [[Bryn Shander]].
+Arriving around 2:00 PM under pitch-black skies, the party followed Baaa's nose for hay and manure to Triglio. Proprietor Jestin Hunrae revealed Torrga and her unnervingly cold bodyguard left 90 minutes earlier and explained the rigged sacrifice lotteries across [[Ten-Towns of Icewind Dale|Ten-Towns]]. Sensing a massive blizzard due by 9:00 PM, Niam urged an immediate 2-hour march to Bryn Shander.
 
 > [!abstract]- Full Combat & Roll Log
 > - **Luxenfrix:** 17 Stealth while looming in the back aisles.
@@ -67,7 +67,7 @@ Arriving at the southwest gate at 5:00 PM, guards halted the heavily armored par
 > - **Io:** 16 Insight with advantage to defuse gatekeeper suspicion.
 
 ### Scene 4: Secrets of the Morning Lord & Blackiron Blades
-At [[Blackiron Blades]], [[Elza]] and [[Garn the Hammer|Garn]] revealed Torrga had traded an hour earlier and was staying at the North Look inn. Meanwhile, at the run-down House of the Morning Lord presided over by [[Miishan]], Niam contacted disguised beggar [[Beldora]] via lute counterpoint, learning Sephek likely prowls alone tonight. Inside, Io donated 10 gp and offered her moving prayer, receiving a shooting-star omen pointing toward a cold evil in northern Bryn Shander plus a free *Guiding Bolt*. The party reunited outside the smithy.
+At Blackiron Blades, Elza and Garn revealed Torrga had traded an hour earlier and was staying at the North Look inn. Meanwhile, at the run-down House of the Morning Lord presided over by [[Miishan]], Niam contacted disguised beggar Beldora via lute counterpoint, learning Sephek likely prowls alone tonight. Inside, Io donated 10 gp and offered her moving prayer, receiving a shooting-star omen pointing toward a cold evil in northern Bryn Shander plus a free *Guiding Bolt*. The party reunited outside the smithy.
 
 > [!abstract]- Full Combat & Roll Log
 > - **Ji-rah (Mike):** Empty inventory check for hunt pelts at Blackiron Blades.

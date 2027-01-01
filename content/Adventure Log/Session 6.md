@@ -16,18 +16,18 @@ tags:
 
 - **The Missing Son:** [[Hrun Mulphoon]] vanished alongside cultists bearing chardalyn amulets; clues point inside the fortified castle at [[Caer-Dineval]].
 - **The Cult of [[Levistus]]:** Black-robed cultists sporting chardalyn pendants honoring the frozen archdevil patrol town and enter the fortress grounds.
-- **Starvation and Trade Drought:** The ferry between [[Caer-Dineval]] and [[Easthaven]] has been broken for 2 months, stranding trade, cutting off mead, and crushing morale.
+- **Starvation and Trade Drought:** The ferry between Caer-Dineval and [[Easthaven]] has been broken for 2 months, stranding trade, cutting off mead, and crushing morale.
 - **Infiltrating the Caer:** Castle sentries keep regular watch rotations around the stone walls, ruling out a sloppy breach attempt.
 
 ## Story Summary
 
-**Arming up for the Eastway.** Departing [[Bremen]] toward [[Caer-Dineval]] in search of [[Cora Mulphoon]]'s missing son, [[Ji-rah]] pooled 400 gp (310 gp personal, 90 gp party) for a +1 greataxe while selling his old axe for 30 gp, and [[Io Astraea|Io]] equipped the *Moon-Touched Shortsword*.
+**Arming up for the Eastway.** Departing [[Bremen]] toward Caer-Dineval in search of [[Cora Mulphoon]]'s missing son, [[Ji-rah]] pooled 400 gp (310 gp personal, 90 gp party) for a +1 greataxe while selling his old axe for 30 gp, and [[Io Astraea|Io]] equipped the *Moon-Touched Shortsword*.
 
 **Ambush in blinding frost.** Past [[Targos]] on the Eastway, a spectral coldlight walker erupted from the tundra and critically struck Io in the opening round for 27 cold damage (halved from 55), dropping her unconscious. [[Luxenfrix]] answered with *Rebuke the Violent* to reflect 27 radiant damage straight back into the horror's chest.
 
 **Fire, lightning, and hay.** [[Baaa Hamut|Baaa]] hammered the walker with *Eldritch Blast* while Ji-rah raged with blue lightning breath and his new +1 greataxe. Luxenfrix hauled Io back up with *Lay on Hands* and weathered blinding cold claws before Baaa blew the horror to cinders—filling the air with the scent of sweet farm hay.
 
-**Pyre, moose, and devil cultists.** Rather than risk necromantic resurrection, the party cremated the walker after Io laid 2 gp across its eyes for passage. That night, Ji-rah felled a wild moose so the party feasted off the grid under [[Auril, the Frostmaiden|Auril]]'s aurora. Reaching [[Caer-Dineval]] mid-afternoon, they found a starving settlement and spotted black-robed figures wearing chardalyn amulets of [[Levistus]] before heading into [[The Uphill Climb]].
+**Pyre, moose, and devil cultists.** Rather than risk necromantic resurrection, the party cremated the walker after Io laid 2 gp across its eyes for passage. That night, Ji-rah felled a wild moose so the party feasted off the grid under [[Auril, the Frostmaiden|Auril]]'s aurora. Reaching Caer-Dineval mid-afternoon, they found a starving settlement and spotted black-robed figures wearing chardalyn amulets of Levistus before heading into [[The Uphill Climb]].
 
 ## Memorable Moments
 
@@ -37,7 +37,7 @@ tags:
 > *Spoken from the floor after taking 27 cold damage (halved from 55).*
 
 > [!example] Funeral Pyre for the Coldlight Walker
-> After a grim debate about preventing necromantic resurrection, [[Luxenfrix]] insisted on burning the walker's corpse with tinderbox and oil while [[Io Astraea|Io]] placed 2 gp over its eyes as passage coins to the next world.
+> After a grim debate about preventing necromantic resurrection, Luxenfrix insisted on burning the walker's corpse with tinderbox and oil while Io placed 2 gp over its eyes as passage coins to the next world.
 
 > [!quote] Luxenfrix — *charging into melee with a greataxe*
 > "Take it, take it, cunt!"
@@ -83,7 +83,7 @@ Cooperating beneath the shimmering sky, the party pitched camp, hunted a wild mo
 > - **Baaa:** Performance advantage pass (fire pit shrine).
 
 ### Arrival at Caer-Dineval
-Arriving mid-afternoon beneath the watchtower-and-trout crest, the party found sullen, starving residents cut off for 2 months by a broken ferry to [[Easthaven]]. Ji-rah spotted black-robed figures wearing chardalyn pendants marked with [[Levistus]], scoped the vigilant castle walls, and led the group toward [[The Uphill Climb]].
+Arriving mid-afternoon beneath the watchtower-and-trout crest, the party found sullen, starving residents cut off for 2 months by a broken ferry to Easthaven. Ji-rah spotted black-robed figures wearing chardalyn pendants marked with Levistus, scoped the vigilant castle walls, and led the group toward The Uphill Climb.
 
 > [!abstract]- Full Combat & Roll Log
 > - **History checks:** All failed DC 10.

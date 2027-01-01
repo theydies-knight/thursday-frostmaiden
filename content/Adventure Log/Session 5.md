@@ -22,13 +22,13 @@ tags:
 
 ## Story Summary
 
-**Grim cleanup in Bryn Shander.** With [[Sephek Kaltro]]'s head bagged and 4 bandit corpses stacked in an alley by [[Ji-rah]], [[Io Astraea|Io]] whispered a solemn [[Selûne|Selûnitan]] prayer while the tundra began wearing down their furs. While the others retreated to warmth, [[Niam Sol|Niam]] plotted a darker move for captive [[Torrga Icevein]].
+**Grim cleanup in Bryn Shander.** With [[Sephek Kaltro]]'s head bagged and 4 bandit corpses stacked in an alley by [[Ji-rah]], [[Io Astraea|Io]] whispered a solemn [[Selûne|Selûnitan]] prayer while the tundra began wearing down their furs. While the others retreated to warmth, [[Niam Sol|Niam]] plotted a darker move for captive Torrga Icevein.
 
-**An eclipse of the soul.** With eerie telepathic encouragement from [[Baaa Hamut|Baaa]], Niam dragged Torrga into an abandoned shed and tortured her with *Primal Savagery* acid claws, a sickle, and *Cure Wounds* to prolong her consciousness. She gasped out that an Aurilite druid resurrected Sephek and named a [[Zhentarim]] contact: **Naerth**. Stepping back into the snow, Niam felt an icy eclipse—[[Lathander]] had averted his gaze.
+**An eclipse of the soul.** With eerie telepathic encouragement from [[Baaa Hamut|Baaa]], Niam dragged Torrga into an abandoned shed and tortured her with *Primal Savagery* acid claws, a sickle, and *Cure Wounds* to prolong her consciousness. She gasped out that an Aurilite druid resurrected Sephek and named a Zhentarim contact: **Naerth**. Stepping back into the snow, Niam felt an icy eclipse—Lathander had averted his gaze.
 
-**Kicking the hornets' nest.** When Io brought hot stew out an hour later, they found slashed ropes and an empty shed—precisely as Niam intended. His firefly Wildfire Spirit tracked Torrga's footsteps north. After a long rest mending winter gear beneath [[Auril, the Frostmaiden|Auril]]'s midnight aurora, Niam tipped off [[Beldora]] about Naerth (retcon) and the party marched back to [[Bremen]].
+**Kicking the hornets' nest.** When Io brought hot stew out an hour later, they found slashed ropes and an empty shed—precisely as Niam intended. His firefly Wildfire Spirit tracked Torrga's footsteps north. After a long rest mending winter gear beneath [[Auril, the Frostmaiden|Auril]]'s midnight aurora, Niam tipped off Beldora about Naerth (retcon) and the party marched back to [[Bremen]].
 
-**Bounty and broken families.** At the Sifter's Pan, [[Hlin Trollbane]] paid 300 gp for Sephek's head. Innkeeper [[Cora Mulphoon]] broke down pleading for help finding her son, who turned hostile wearing a [[Chardalyn]] talisman alongside two tieflings heading toward [[Caer-Dineval]] or [[Ten-Towns of Icewind Dale#Caer-Konig|Caer-Konig]]. Outfitted with tents, a 300 gp *Revivify* diamond, and illicit romance novels, the party readied to head east.
+**Bounty and broken families.** At the Sifter's Pan, [[Hlin Trollbane]] paid 300 gp for Sephek's head. Innkeeper Cora Mulphoon broke down pleading for help finding her son, who turned hostile wearing a Chardalyn talisman alongside two tieflings heading toward Caer-Dineval or Caer-Konig. Outfitted with tents, a 300 gp *Revivify* diamond, and illicit romance novels, the party readied to head east.
 
 ## Memorable Moments
 
@@ -70,7 +70,7 @@ Niam rejoined the tavern for pints and stew. Returning with Io an hour later to 
 > - **Ji-rah:** 17 repair check on pelts (→ 1 wear).
 
 ### Bounty and Broken Families in Bremen
-In a brief retcon, Niam passed Naerth's name to [[Beldora]] before leaving Bryn Shander. At the Sifter's Pan, Ji-rah dumped Sephek's head on the table and disgusted [[Hlin Trollbane]] paid 300 gp. [[Cora Mulphoon]] then begged the party to find her missing son, last seen wearing a chardalyn talisman with two tieflings heading toward a castle—describing his wood-carved Celtic knot ring as a focus for divine tracking.
+In a brief retcon, Niam passed Naerth's name to Beldora before leaving Bryn Shander. At the Sifter's Pan, Ji-rah dumped Sephek's head on the table and disgusted Hlin Trollbane paid 300 gp. Cora Mulphoon then begged the party to find her missing son, last seen wearing a chardalyn talisman with two tieflings heading toward a castle—describing his wood-carved Celtic knot ring as a focus for divine tracking.
 
 ### Provisions and Paperbacks
 Preparing for a 20-mile eastward trek, the party bought 5 winter tents, bedrolls, and candles, traded the five 100 gp gemstones for a 300 gp diamond and 200 gp coin, and raided a hidden back-alley shelf of pulp romance novels uncovered by Baaa (who chewed on discarded pages).

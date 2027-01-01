@@ -20,9 +20,9 @@ tags:
 
 ## Story Summary
 
-**Singing trout and dark ethics.** Regrouping outside [[Blackiron Blades]], [[Niam Sol|Niam]], [[Io Astraea|Io]], and [[Ji-rah]] headed to the rowdy Northlook tavern—home to [[#Ol' Bitey]], a singing taxidermied knucklehead trout. Over stew, rare molasses cookies, and blue-rare meat, they decided legal justice was impossible and hatched a scheme from Io's romance novels: lure [[Torrga Icevein]] out of town with a freshly killed owlbear carcass.
+**Singing trout and dark ethics.** Regrouping outside [[Blackiron Blades]], Niam, Io, and Ji-rah headed to the rowdy Northlook tavern—home to [[#Ol' Bitey]], a singing taxidermied knucklehead trout. Over stew, rare molasses cookies, and blue-rare meat, they decided legal justice was impossible and hatched a scheme from Io's romance novels: lure Torrga Icevein out of town with a freshly killed owlbear carcass.
 
-**A fly on the wall.** At dusk, a soul-bleaching drop in temperature heralded [[Auril, the Frostmaiden|Auril]]'s nightly spell just as Torrga and [[Sephek Kaltro]] stomped inside. Niam warged into a housefly familiar to eavesdrop, learning Sephek was stepping out alone for "other business." Ji-rah stumbled out pretending to be drunk, followed closely by Io—who slipped a Subtle *Warding Bond* onto Niam before leaving.
+**A fly on the wall.** At dusk, a soul-bleaching drop in temperature heralded [[Auril, the Frostmaiden|Auril]]'s nightly spell just as Torrga and Sephek Kaltro stomped inside. Niam warged into a housefly familiar to eavesdrop, learning Sephek was stepping out alone for "other business." Ji-rah stumbled out pretending to be drunk, followed closely by Io—who slipped a Subtle *Warding Bond* onto Niam before leaving.
 
 **Blizzard tracking and bad bluffs.** Blinding snow disoriented Ji-rah until Io's divine intuition guided them toward Sephek's unnatural cold, revealing a holographic aurora glowing in her hair. Inside, Niam entertained the tavern with his lute to earn tips and alert his friends, pitching the fake owlbear pelt with a terrible bluff that greedy Torrga swallowed whole.
 
@@ -41,7 +41,7 @@ tags:
 > *Io dropping the insult directly to the face of Auril's undead assassin while making small talk.*
 
 > [!example] Soul-Bleaching Dusk Magic
-> At dusk, Niam felt [[Auril, the Frostmaiden|Auril]] stirring up her nightly spell, plunging the temperature to a bone-bleaching cold right before Sephek Kaltro walked through the tavern doors.
+> At dusk, Niam felt Auril stirring up her nightly spell, plunging the temperature to a bone-bleaching cold right before Sephek Kaltro walked through the tavern doors.
 
 > [!example] Sephek Reveals His Cold Heart
 > When pressed on surviving without a coat, Sephek smiled, flared his glowing blue eyes, summoned ice mephits from the storm, and called out to Torrga—springing twin ambushes on the split party.
@@ -49,14 +49,14 @@ tags:
 ## Scene Breakdown
 
 ### Regrouping at Blackiron Blades
-Niam and Io met Ji-rah outside [[Blackiron Blades]], both carrying heavy moral weight from their recent detours—Niam wrestling with his Harper orders and Io conflicted about divine approval to end a life. Ji-rah clocked their grim moods and they moved to a tavern to talk over a warm meal.
+Niam and Io met Ji-rah outside Blackiron Blades, both carrying heavy moral weight from their recent detours—Niam wrestling with his Harper orders and Io conflicted about divine approval to end a life. Ji-rah clocked their grim moods and they moved to a tavern to talk over a warm meal.
 
 > [!abstract]- Full Combat & Roll Log
 > - **Ji-rah:** 17 Insight (noticed companions' heavy thoughts).
 > - **Niam:** 14 Insight (clocked Ji-rah's concern).
 
 ### Scheming at the Northlook
-Inside the loud Northlook, interrupted periodically by [[#Ol' Bitey]]'s *Magic Mouth* rhyme and drunken chorus, Niam argued local corruption made a trial impossible. Io protested vigilante justice and swore not to strike the final blow, but proposed baiting Torrga with a romance-novel ambush using Ji-rah's owlbear necklace trophy as proof of a fresh kill.
+Inside the loud Northlook, interrupted periodically by Ol' Bitey's *Magic Mouth* rhyme and drunken chorus, Niam argued local corruption made a trial impossible. Io protested vigilante justice and swore not to strike the final blow, but proposed baiting Torrga with a romance-novel ambush using Ji-rah's owlbear necklace trophy as proof of a fresh kill.
 
 > [!abstract]- Full Combat & Roll Log
 > - **Niam:** 22 Perception (confirmed targets absent, room too loud to eavesdrop).
