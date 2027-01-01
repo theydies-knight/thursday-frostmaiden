@@ -1,189 +1,114 @@
 ---
-title: Summary
+title: An Eclipse in the Snow
 date: 2026-11-12
 tags:
   - Adventure
 ---
-# Summary
+# An Eclipse in the Snow
 
-Following the chaotic takedown of [[Sephek Kaltro]] and the subjugation of [[Torrga Icevein]], the party stood bloodied amid the stinging winds of Bryn Shander. With Sephek’s severed head bagged for proof and four fallen bandits strewn across the snow, the adventurers faced immediate cleanup. [[Ji-rah]] hoisted the corpses over his burly dragonborn shoulders, stacking them into an alleyway for eventual town collection, while [[Io Astraea|Io]] whispered a solemn Selûnitan prayer over their departing spirits. The biting tundra began taking its toll on their cold weather garments, prompting the party to retreat toward shelter, though [[Niam Sol|Niam]] harbored darker intentions for their captive caravan leader.
+> [!info] Session 5 at a Glance
+> - **Route:** [[Bryn Shander]] (abandoned shed & tavern) → [[Bremen]] (Sifter's Pan)
+> - **Current Location:** [[Bremen]], preparing to march 20 miles east toward [[Caer-Dineval]] / [[Ten-Towns of Icewind Dale#Caer-Konig|Caer-Konig]]
+> - **Key Beats:** [[Niam Sol|Niam]] tortured [[Torrga Icevein]] (Lathander turned away) · Torrga escaped north · Collected 300 gp bounty · Took [[Cora Mulphoon]]'s missing-son quest
+> - **Party Status:** Long rest finished (gear repaired) · Cold Weather Gear Wear: [[Ji-rah]] 1, [[Baaa Hamut|Baaa]] 1, Niam 0 · +300 gp bounty · +200 gp & 300 gp diamond (gem barter) · Bought 5 winter tents (10 gp), bedrolls (2 gp), candles (5 cp) · Heroic Inspiration: Ji-rah & Niam · Loric Inspiration: Niam
 
-Determined to pry answers about the Zhentarim and the unnatural cold without scandalizing the devout Io, Niam engineered a distraction with [[Baaa Hamut|Baaa]]’s subtle, eerily perceptive blessing. Dragging [[Torrga Icevein]] into an abandoned merchant shed, Niam subjected the bound caravan boss to a brutal interrogation. Using *Primal Savagery*, acid-coated claws, and a farmer’s sickle, Niam tore through Torrga's flesh, interspersing the torment with cynical casts of *Cure Wounds* to keep her conscious. Through bloody gasps, Torrga revealed that Sephek had perished long ago before being resurrected by a druid sworn to the Frostmaiden, eventually coughing up a local [[Zhentarim]] contact name: Naerth. When Niam departed the bloody shed, leaving Torrga bound, the druid felt an icy eclipse stifle his spirit—a divine pall signaling that the Morninglord, [[Lathander]], had averted his gaze from the atrocity.
+## Active Threads
 
-Returning to the tavern to purchase Ji-rah a soothing post-combat pint, Niam maintained a calm facade until Io insisted on taking hot stew out to the prisoner. Upon their arrival at the shed an hour later, they discovered slashed ropes and an empty space—Torrga had slipped her bonds and vanished into the snowdrifts, precisely as Niam had anticipated by intentionally leaving her an escape vector to "kick the hornets' nest." Niam’s wildfire spirit, manifested as an ember-glowing firefly, braved the blizzard and tracked Torrga's footsteps northward out of town. After a long rest spent mending shredded furs and resting beneath the grim shimmer of Auril's midnight aurora, the party trekked the frozen expanse back to Bremen.
+- **The Missing Son of Bremen:** Track down [[Cora Mulphoon]]'s son at [[Caer-Dineval]] or [[Ten-Towns of Icewind Dale#Caer-Konig|Caer-Konig]] and investigate the two tieflings wearing chardalyn talismans.
+- **The [[Chardalyn]] Threat:** Uncover who is crafting and distributing fiendish chardalyn jewelry across [[Ten-Towns of Icewind Dale|Ten-Towns]].
+- **Naerth and the [[Zhentarim]]:** Follow up on Torrga's contact, Naerth, and monitor [[Beldora]] and the Harpers' reaction.
+- **Torrga's Flight:** [[Torrga Icevein]] escaped north into the wastes, still alive and aware of the party's involvement.
+- **[[Lathander]]'s Disfavor:** Niam must reckon with the spiritual eclipse shadowing his connection to the Morninglord after torturing Torrga.
 
-Arriving at the Sifter's Pan, the party presented Sephek's bagged head to Hlin Trollbane, securing an enriched bounty of 300 gold pieces. However, peaceful respite proved fleeting when the innkeeper, [[Cora Mulphoon]], approached in tears. She pleaded for help regarding her missing son, who had vanished alongside two suspicious tieflings bearing sinister talismans of chardalyn—a fiend-corrupted mineral capable of madness—toward the fortresses of [[Ten-Towns of Icewind Dale#Caer-Konig|Caer  Konig]] or [[Caer-Dineval]]. Outfitting themselves with winter tents, fresh rations, a diamond for *Revivify*, and a stash of illicit romance novels excavated by Baaa from a local back-alley shelf, the party prepared to march eastward across the icy wastes.
+## Story Summary
 
-# Threads
+**Grim cleanup in Bryn Shander.** With [[Sephek Kaltro]]'s head bagged and 4 bandit corpses stacked in an alley by [[Ji-rah]], [[Io Astraea|Io]] whispered a solemn [[Selûne|Selûnitan]] prayer while the tundra began wearing down their furs. While the others retreated to warmth, [[Niam Sol|Niam]] plotted a darker move for captive [[Torrga Icevein]].
 
-- **The Missing Son of Bremen:** Track down [[Cora Mulphoon]]'s son at [[Caer-Dineval]] or [[Caer-Konig]] and investigate the two tieflings influencing him with chardalyn talismans.
-- **The Chardalyn Threat:** Uncover who is distributing and crafting fiendish [[Chardalyn]] jewelry across [[Ten-Towns of Icewind Dale|Ten-Towns]].
-- **Naerth and the Zhentarim:** Follow up on Torrga's contact, Naerth, and monitor how Beldora and the Harpers react to the [[Zhentarim]] presence in Icewind Dale.
-- **Torrga's Flight:** Torrga escaped north into the wastes; she remains an active enemy with knowledge of the party's involvement.
-- **Lathander's Disfavor:** Niam must navigate the spiritual eclipse shadowing his connection to the Morninglord after torturing Torrga.
+**An eclipse of the soul.** With eerie telepathic encouragement from [[Baaa Hamut|Baaa]], Niam dragged Torrga into an abandoned shed and tortured her with *Primal Savagery* acid claws, a sickle, and *Cure Wounds* to prolong her consciousness. She gasped out that an Aurilite druid resurrected Sephek and named a [[Zhentarim]] contact: **Naerth**. Stepping back into the snow, Niam felt an icy eclipse—[[Lathander]] had averted his gaze.
 
-# Memorable Moments
+**Kicking the hornets' nest.** When Io brought hot stew out an hour later, they found slashed ropes and an empty shed—precisely as Niam intended. His firefly Wildfire Spirit tracked Torrga's footsteps north. After a long rest mending winter gear beneath [[Auril, the Frostmaiden|Auril]]'s midnight aurora, Niam tipped off [[Beldora]] about Naerth (retcon) and the party marched back to [[Bremen]].
 
-> [!note]
+**Bounty and broken families.** At the Sifter's Pan, [[Hlin Trollbane]] paid 300 gp for Sephek's head. Innkeeper [[Cora Mulphoon]] broke down pleading for help finding her son, who turned hostile wearing a [[Chardalyn]] talisman alongside two tieflings heading toward [[Caer-Dineval]] or [[Ten-Towns of Icewind Dale#Caer-Konig|Caer-Konig]]. Outfitted with tents, a 300 gp *Revivify* diamond, and illicit romance novels, the party readied to head east.
+
+## Memorable Moments
+
+> [!quote] Baaa Hamut — *telepathic encouragement before the shed*
 > "All for the greater harvest."
-> -- Baaa Hamut
-> *Uttered as Baaa gave Niam unblinking telepathic encouragement, filling the air with the sensory stench of manure and dry straw.*
-
-> [!note]
-> **Niam felt an eclipse cast across his soul as Lathander hid his light following the gruesome interrogation.**
-> 
-
-*Triggered by Niam's repeated use of acid claws and restorative healing spells to endlessly torture the bound merchant Torrga.*
-
-> [!note]
-> "You do know that I'm not an innocent, right? Just because I grew up very cloistered does not mean I am naive."
-> - Io Astraea
 >
-> *Said while hurriedly clutching two trashy fantasy romance novels in a shop's back room, blushing bright pink to the tips of her ears.*
+> *Delivered with unblinking intensity, filling the air with the scent of manure and dry straw.*
 
-# Scenes
+> [!example] Lathander Turns Away
+> After repeatedly alternating acid claws (*Primal Savagery*) and *Cure Wounds* to prolong Torrga's torture, Niam stepped outside and felt an eclipse fall across his soul—the Morninglord hiding his light from the druid.
 
-## Cleaning Up Bryn Shander
+> [!quote] Io Astraea — *clutching two trashy paperbacks*
+> "You do know that I'm not an innocent, right? Just because I grew up very cloistered does not mean I am naive."
+>
+> *Blushing bright pink to the tips of her ears in a shop's back room.*
 
- *The companions clean up the grisly aftermath of battle and manage their freezing gear.*
+## Scene Breakdown
 
-- Ji-rah bundles the four dead bandit bodies and heaves them into a back alleyway out of the main thoroughfares.
-- Io recites a Selûnitan prayer over the dead; her Religion check (19) invokes the Moonmaiden's grace alongside a distinct feeling of divine judgment over their souls.
-- Wear-and-tear rules take effect on cold weather equipment: Ji-rah and Baaa each take 2 points of wear, while Niam takes 1 point.
-- Io notices Ji-rah's extensive combat injuries and casts *Cure Wounds*, restoring 14 hit points with a soothing lunar breeze.
+### Cleaning Up Bryn Shander
+Ji-rah hauled the 4 bandit corpses into a back alley while Io offered a Selûnitan prayer over their souls. Cold weather gear wear kicked in for the party before Io knitted Ji-rah's lingering battle wounds with *Cure Wounds*.
 
-## The Shed Behind the Alley
+> [!abstract]- Full Combat & Roll Log
+> - **Io:** 19 Religion (Selûnitan grace + divine judgment); *Cure Wounds* → +14 HP to Ji-rah.
+> - **Cold Weather Gear Wear (max 4):** Ji-rah +2 · Baaa +2 · Niam +1.
 
- *Niam extracts vital intelligence through calculated cruelty while the rest of the party relaxes.*
+### The Shed Behind the Alley
+Slipping away with Baaa's unblinking psychic blessing, Niam dragged Torrga into an abandoned shed. Alternating *Primal Savagery*, *Cure Wounds*, and non-lethal sickle strikes, he forced out two truths: an Aurilite druid resurrected Sephek, and Torrga's Zhentarim contact is Naerth. Stepping outside, Niam felt Lathander turn away.
 
-- Niam attempts to stealthily separate Torrga from Io's sight; Baaa clocks the deception and psychically fuels Niam’s ruthlessness with a patron blessing (Persuasion natural 20).
-- Niam drags Torrga into an abandoned shed and rakes her face with *Primal Savagery* (4 acid damage).
-- Torrga reveals Sephek was slain prior to being reanimated by an Aurilite druid, and that she operates under Zhentarim protection.
-- Niam uses *Primal Savagery* again (3 acid damage), casts *Cure Wounds* to reset her suffering, and strikes her with a sickle non-lethally.
-- An Intimidation/Persuasion check (17) breaks Torrga's resolve, forcing her to spit out a Zhentarim contact name: Naerth.
-- Upon stepping out into the snow, Niam rolls Religion (dirty 20) and feels an internal eclipse: Lathander has turned his face away from the druid.
+> [!abstract]- Full Combat & Roll Log
+> - **Baaa:** Persuasion Nat 20 (psychic encouragement).
+> - **Niam:** *Primal Savagery* (4 acid, then 3 acid) + *Cure Wounds* + non-lethal sickle; Intimidation/Persuasion 17 broke Torrga; Religion dirty 20 felt Lathander's eclipse.
 
-## A Cold Trail and Auril's Aurora
+### A Cold Trail and Auril's Aurora
+Niam rejoined the tavern for pints and stew. Returning with Io an hour later to feed the prisoner, they found slashed ropes and an empty shed—Niam admitted he left her loose to flush out her handlers. His firefly Wildfire Spirit tracked her north for 30 minutes before Auril's 10:00 PM aurora rolled across the sky and the party took a long rest to repair gear.
 
- *The prisoner makes a predictable break for it as the nightly curse sweeps the sky.*
+> [!abstract]- Full Combat & Roll Log
+> - **Niam:** 20 Survival (tracked Torrga's trail); 21 Survival (long-rest gear repair → Niam 0 wear).
+> - **Io:** *Mending* repaired 1 wear on Baaa (→ 1 wear).
+> - **Ji-rah:** 17 repair check on pelts (→ 1 wear).
 
-- Niam reconvenes with the party at the tavern, ordering pints and warm stews.
-- Io and Niam return to the shed one hour later to deliver food and find the ropes severed and Torrga gone.
-- Niam reveals he deliberately left her unmonitored to "kick the nest" and flush out her handlers.
-- Niam tracks her fresh trail with a Survival check (20) and sends his Wildfire Spirit, manifested as a hovering firefly, scouting north along her path for thirty minutes.
-- At 10:00 PM, Auril's magical aurora washes over Icewind Dale in chilling luminescent sheets.
-- During a long rest, the party repairs their gear: Niam succeeds on Survival (21), Io mends Baaa’s outfit, and Ji-rah patches his pelts (17).
+### Bounty and Broken Families in Bremen
+In a brief retcon, Niam passed Naerth's name to [[Beldora]] before leaving Bryn Shander. At the Sifter's Pan, Ji-rah dumped Sephek's head on the table and disgusted [[Hlin Trollbane]] paid 300 gp. [[Cora Mulphoon]] then begged the party to find her missing son, last seen wearing a chardalyn talisman with two tieflings heading toward a castle—describing his wood-carved Celtic knot ring as a focus for divine tracking.
 
-## Bounty and Broken Families in Bremen
+### Provisions and Paperbacks
+Preparing for a 20-mile eastward trek, the party bought 5 winter tents, bedrolls, and candles, traded the five 100 gp gemstones for a 300 gp diamond and 200 gp coin, and raided a hidden back-alley shelf of pulp romance novels uncovered by Baaa (who chewed on discarded pages).
 
- *The party collects their reward at the Sifter's Pan and takes on a desperate rescue mission.*
+> [!abstract]- Full Combat & Roll Log
+> - **Baaa:** 18 check (found hidden adult bookshelf behind supply crates).
+> - **Purchases / Barter:** -10 gp (5 winter tents), -2 gp (bedrolls), -5 cp (candles); 5×100 gp gems → 300 gp diamond + 200 gp coin.
 
-- The party makes the morning march back to Bremen across the frozen wastes.
-- (Retcon beat): Before leaving Bryn Shander, Niam met secretly with his Harper contact Beldora to deliver the name Naerth, aligning with existing Harper intelligence.
-- At the Sifter's Pan, Ji-rah places Sephek's severed head onto the table, prompting a disgusted Hlin Trollbane to pay 300 gold pieces.
-- The proprietress, Cora Mulphoon, breaks down over her missing son, who returned hostile from an expedition wearing a chardalyn talisman with two tieflings before departing for a castle.
-- History checks reveal that chardalyn is a crystalline substance unique to Icewind Dale, durable as metal and receptive to fiendish magic that warps mortal minds over prolonged exposure.
-- Cora describes her son's wood-carved Celtic knot ring, giving Io a mental focus for divine navigation.
+## Quick Reference
 
-## Provisions and Paperbacks
+### NPCs & Creatures
+| Name | Role / Details | Status |
+| --- | --- | --- |
+| [[Cora Mulphoon]] | Widowed Halfling/proprietress of the Sifter's Pan; gave travel bread, rations, ale cask | Seeking rescue for her son |
+| [[Hlin Trollbane]] | Retired bounty hunter; repulsed by the severed head | Paid 300 gp bounty |
+| [[Beldora]] | Undercover Harper contact in Bryn Shander (retcon meeting) | Confirmed "Naerth" matches intel |
+| [[Torrga Icevein]] | Tortured by Niam; revealed Aurilite druid & Naerth | Escaped north |
 
- *The adventurers outfit themselves for a long trek and uncover unexpected reading material.*
+### Locations
+| Location | Description |
+| --- | --- |
+| [[Bryn Shander]] | Site of cleanup, shed interrogation, and Beldora handoff |
+| [[Bremen]] | Lakeside settlement; Sifter's Pan bounty hand-in and provisioning |
+| [[Caer-Dineval]] | Fortified castle ~20 miles east; likely destination alongside [[Ten-Towns of Icewind Dale#Caer-Konig\|Caer-Konig]] |
 
-- The party prepares for a 20-mile expedition toward Caer-Dineval and Caer-Konig, opting to purchase five winter tents (10 gp total), bedrolls (2 gp), and candles (5 cp).
-- Visiting a local trader, the party exchanges five 100 gp gemstones for a 300 gp diamond (suitable for *Revivify*) and 200 gp in coin.
-- Seeking escapist fiction, Io searches for romance novels; Baaa uncovers a hidden adult bookshelf behind supply crates (rolling an 18) while happily chewing on discarded book pages.
-- The party purchases light novels including *The Paladin's Promise*, *Of Harpers and Harlots*, and *The Merger of Midnight* before preparing to set out east.
+### Notable Loot, Items & State Changes
+| Item / Resource | Character / Party | Details |
+| --- | --- | --- |
+| Hlin's Bounty | Party | +300 gp for Sephek's bagged severed head |
+| Diamond (300 gp) + 200 gp | Party | Bartered from five 100 gp gems (*Revivify* component) |
+| [[Chardalyn]] Talismans | Lore / Quest | Dark fiendish crystal amulets worn by Cora's son & 2 tieflings |
+| Pulp Romance Novels | [[Io Astraea]] / [[Baaa Hamut]] | *The Paladin's Promise*, *Of Harpers and Harlots*, *The Merger of Midnight* |
+| Gear Purchases | Party | 5 winter tents (10 gp), bedrolls (2 gp), candles (5 cp) |
+| Cold Weather Gear Wear | Party | Ji-rah 1 · Baaa 1 · Niam 0 (repaired during long rest) |
+| Heroic / Loric Inspiration | [[Ji-rah]] / [[Niam Sol]] | Ji-rah +1 Heroic · Niam +1 Heroic & +1 Loric (MVP interrogation) |
 
-# NPCs
+## Table Banter
 
-## Cora Mulphoon
-
-The weary proprietress of the Sifter's Pan inn in Bremen whose husband passed away years ago. Distraught over her only son's sudden corruption by fiendish chardalyn talismans and his disappearance with two tieflings, she begged the party to search the fortresses of Caer-Konig and Caer-Dineval, supplying them with travel bread, rations, and an ale cask.
-
-## Hlin Trollbane
-
-The retired bounty hunter residing in Bremen who hired the party to eliminate Sephek Kaltro. Grateful though distinctly repulsed when Ji-rah slapped Sephek’s severed head onto her table, she rewarded the party 300 gold pieces for their swift, decisive success.
-
-## Beldora
-
-A Harper agent operating undercover in Bryn Shander as an unhoused vagrant. Met in secret by Niam during the night, she validated that the name "Naerth" matched active Harper intelligence concerning Zhentarim activity in the region.
-
-## Torrga Icevein
-
-The dwarven merchant captain running Torg’s caravan. After being captured, she was dragged to an abandoned shed and severely tortured by Niam with acid and a sickle, eventually disclosing Sephek’s ties to an Aurilite druid and the name Naerth before severing her ropes and fleeing north.
-
-# Locations
-
-## Bryn Shander
-
-The fortified trade capital of Ten-Towns where the party concluded their battle against Torg's caravan, interrogated Torrga in an abandoned alley shed, and rendezvoused with Harper intelligence.
-
-## Bremen
-
-A smaller lakeside settlement on Maer Dualdon where the party returned to the Sifter's Pan inn, collected their bounty from Hlin, spoke with Cora, and purchased supplies.
-
-## Caer-Dineval
-
-A fortified castle settlement roughly twenty miles east across the tundra, named alongside Caer-Konig as the likely destination of Cora's wayward son and his tiefling companions.
-
-# Items
-
-## Bagged Severed Head of Sephek Kaltro
-
-Carried by Ji-rah in a paper and burlap sack, this gory trophy served as irrefutable proof of Sephek's demise and secured the party's 300 gp bounty from Hlin.
-
-## Chardalyn Talismans
-
-Dark, fiendishly suffused crystalline amulets worn by Cora's son and two accompanying tieflings. The crystalline substance is unique to Icewind Dale, possessing the strength of forged metal but prone to corrupting the minds of those who wear it.
-
-## Diamond (300 gp)
-
-Acquired by the party by bartering three unappraised 100 gp gemstones with a Bremen appraiser, secured primarily as material components for future revivification magic.
-
-## Pulp Romance Novels
-
-A collection of dime-store romance and fantasy paperbacks bought by Io and Baaa, including *The Paladin's Promise*, *Of Harpers and Harlots*, and *The Merger of Midnight*, with several pages chewed and eaten by Baaa as "mental digestion."
-
-# Spells
-
-## Cure Wounds
-
-Cast by Io to knit Ji-rah's grievous wounds for 14 hit points with moonlight warmth, and later cast sadistically by Niam on Torrga to heal her acid-burned flesh purely to prolong her interrogation.
-
-## Primal Savagery
-
-Cast repeatedly by Niam to coat his claws in searing acid during Torrga's interrogation, raking across her face to deal corrosive damage.
-
-## Mending
-
-Utilized by Io during the party's long rest to repair one point of structural wear and tear on Baaa's frayed cold weather gear.
-
-# Resources
-
-## Cold Weather Gear Durability
-
-A survival mechanic tracking garment integrity (up to 4 wear-and-tear points before uselessness). Ji-rah and Baaa each accumulated 2 points while Niam took 1 point from combat and the tundra freeze; successful long-rest maintenance and *Mending* reduced Ji-rah and Baaa to 1 point and cleared Niam completely.
-
-## Wildfire Spirit
-
-Expended by Niam to conjure a fiery companion in the shape of a blizzard-defying firefly, used to trail Torrga's escape tracks northward for thirty minutes.
-
-## Heroic Inspiration
-
-Awarded by the GM to Ji-rah for comedic frozen-head banter, and later awarded to Niam as session MVP for his intense and dramatic interrogation roleplay.
-
-## Loric Inspiration
-
-The party awarded Niam a point of Loric Inspiration for the interrogation scene.
-
-# Boons
-
-## Hlin's Bounty
-
-A purse of 300 gold pieces granted to the party by Hlin Trollbane at the Sifter's Pan for the confirmed death of the serial killer Sephek Kaltro.
-
-# Table Banter
-
-- **The Great Tech Blackout:** Before game, Kaylie and Mike traded horror stories about the global Microsoft 365 and Outlook outage, celebrating doing zero office work while Jo Lee joked about Nvidia stock fluctuations.
-- **The "Let It Go" Counter:** After Kaylie repeatedly dropped winter puns ("The cold never bothered me anyway") and Mike chimed in with snowman jokes, Jo officially threatened to start a frozen pop-culture counter.
-- **A Taste for Paper:** Ash left the entire table howling after establishing that Baaa literally ingests knowledge by ripping pages out of dictionaries and crunching on tin can lids like potato chips.
+- **The Great Tech Blackout:** Kaylie and Mike celebrated the global Microsoft 365/Outlook outage saving them from office work while Jo Lee joked about Nvidia stock.
+- **The "Let It Go" Counter:** Repeated winter puns from Kaylie and snowman jokes from Mike forced Jo to threaten an official Frozen pop-culture counter.
+- **A Taste for Paper:** Ash had the table howling by canonizing that Baaa "mentally digests" knowledge by ripping dictionary pages and crunching tin can lids like chips.

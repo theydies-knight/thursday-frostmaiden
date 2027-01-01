@@ -1,213 +1,125 @@
 ---
-title: Summary
+title: A Funeral Pyre on the Eastway
 date: 2026-11-20
 tags:
   - Adventure
 ---
-# Summary
+# A Funeral Pyre on the Eastway
 
-The expedition departed [[Bremen]] with fresh gear and heavy pockets. [[Ji-rah]] traded metal for bloodletting power, purchasing a magical greataxe with coin pooled from his companions, while Io claimed a blade touched by moonlight. Their path led east toward [[Caer-Dineval]] in search of [[Cora Mulphoon]]'s missing son. The journey through the frozen wastes of Icewind Dale promised quiet passage across the tundra, but the arctic frost hid horrors spawned by Auril’s endless winter.
+> [!info] Session 6 at a Glance
+> - **Route:** [[Bremen]] → [[Targos]] → The Eastway (coldlight walker ambush & camp) → [[Caer-Dineval]]
+> - **Current Location:** Entering [[The Uphill Climb]] tavern in [[Caer-Dineval]]
+> - **Key Beats:** [[Ji-rah]] bought a +1 greataxe (400 gp) · Survived a lethal coldlight walker ambush · Built a funeral pyre & moose-meat camp · Spotted [[Levistus]] cultists in Caer-Dineval
+> - **Party Status:** Short rest + Long rest finished (HP reset) · Heroic Inspiration to all · Loric Inspiration to [[Luxenfrix]] · [[Luxenfrix]] spent all 15 *Lay on Hands* before rest · Party -90 gp / Ji-rah -310 gp (+30 gp sold axe) · +14 gp looted
 
-Violence found the travelers on the road past [[Targos]]. A coldlight walker, a spectral horror wrapped in blinding light and cracked skin, stomped into view. Ji-rah hurled a handaxe into the monster’s frozen chest before it retaliated with savage force. The undead horror unleashed a blast of arctic doom, striking [[Io Astraea|Io]] and dropping the cleric into the snow in a single strike. [[Luxenfrix|Luxenfrix]] stood firm, channeled divine retribution through his oath, and reflected radiant fury back into the creature's glowing core.
+## Active Threads
 
-Blood spilled across the ice as the party rallied. [[Baaa Hamut|Baaa]] battered the horror with blasts of eldritch force while Ji-rah unleashed blue dragon lightning and carved deep gashes with his new greataxe. Luxenfrix poured healing touch into Io, dragging the cleric back from death's door before trading brutal axe blows with the walker. Though the monster's freezing claws battered Luxenfrix and blinded the paladin with searing light, Baaa delivered the finishing strike, blowing the creature to cinders with force magic that filled the air with the smell of sweet farm hay.
+- **The Missing Son:** [[Hrun Mulphoon]] vanished alongside cultists bearing chardalyn amulets; clues point inside the fortified castle at [[Caer-Dineval]].
+- **The Cult of [[Levistus]]:** Black-robed cultists sporting chardalyn pendants honoring the frozen archdevil patrol town and enter the fortress grounds.
+- **Starvation and Trade Drought:** The ferry between [[Caer-Dineval]] and [[Easthaven]] has been broken for 2 months, stranding trade, cutting off mead, and crushing morale.
+- **Infiltrating the Caer:** Castle sentries keep regular watch rotations around the stone walls, ruling out a sloppy breach attempt.
 
-Rather than abandon the remains to foul necromancy, the companions built a funeral pyre. Io placed coins over the corpse's eyes to pay its road toll to the next world. After a short rest, the adventurers established camp under the shelter of an icy bluff. Ji-rah hunted down a wild moose, Baaa raised a warm fire shaped like a small wooden shrine, and Luxenfrix pitched sturdy shelters. The party feasted, slept without incident, and reached Caer-Dineval by mid-afternoon. The sullen settlement reeked of despair and starvation, cut off from eastern trade routes. While scouting the perimeter, Ji-rah spotted black-robed figures wearing chardalyn amulets emblazoned with the mark of [[Levistus]], archdevil of the frozen hells. With the fortress bristling with sentries, the adventurers made for [[The Uphill Climb]] tavern to plan their assault.
+## Story Summary
 
-# Threads
+**Arming up for the Eastway.** Departing [[Bremen]] toward [[Caer-Dineval]] in search of [[Cora Mulphoon]]'s missing son, [[Ji-rah]] pooled 400 gp (310 gp personal, 90 gp party) for a +1 greataxe while selling his old axe for 30 gp, and [[Io Astraea|Io]] equipped the *Moon-Touched Shortsword*.
 
-- **The Missing Son:** [[Hrun Mulphoon]] vanished alongside cultists bearing chardalyn amulets; clues point directly inside the fortified castle at Caer-Dineval.
-- **The Cult of Levistus:** Robed cultists sporting chardalyn pendants honoring the frozen archdevil patrol the settlement and enter the fortress grounds.
-- **Starvation and Trade Drought:** The ferry between Caer-Dineval and [[Easthaven]] sat broken for two months, stranding trade, cutting off mead supplies, and pushing locals toward despair.
-- **Infiltrating the Caer:** Castle sentries keep regular watch rotations around the stone walls, ruling out sloppy perimeter breach attempts.
+**Ambush in blinding frost.** Past [[Targos]] on the Eastway, a spectral coldlight walker erupted from the tundra and critically struck Io in the opening round for 27 cold damage (halved from 55), dropping her unconscious. [[Luxenfrix]] answered with *Rebuke the Violent* to reflect 27 radiant damage straight back into the horror's chest.
 
-# Memorable Moments
+**Fire, lightning, and hay.** [[Baaa Hamut|Baaa]] hammered the walker with *Eldritch Blast* while Ji-rah raged with blue lightning breath and his new +1 greataxe. Luxenfrix hauled Io back up with *Lay on Hands* and weathered blinding cold claws before Baaa blew the horror to cinders—filling the air with the scent of sweet farm hay.
 
-> [!note]
+**Pyre, moose, and devil cultists.** Rather than risk necromantic resurrection, the party cremated the walker after Io laid 2 gp across its eyes for passage. That night, Ji-rah felled a wild moose so the party feasted off the grid under [[Auril, the Frostmaiden|Auril]]'s aurora. Reaching [[Caer-Dineval]] mid-afternoon, they found a starving settlement and spotted black-robed figures wearing chardalyn amulets of [[Levistus]] before heading into [[The Uphill Climb]].
+
+## Memorable Moments
+
+> [!quote] Kayleigh (Io Astraea) — *bleeding out from a round-one critical hit*
 > "I spent way too long making a collage for Io for me to die today."
-> - Kayleigh
-> *Spoken from the floor while bleeding out after taking a critical hit of freezing energy.*
-
-> [!note]
-> **A funeral pyre consumed the remains of a coldlight walker after a grim debate about preventing necromantic resurrection.**
 >
-> *Luxenfrix insisted on incineration to stop evil necromancers from raising the shell, while Io honored the departed spirit with passage coins.*
+> *Spoken from the floor after taking 27 cold damage (halved from 55).*
 
-> [!note]
+> [!example] Funeral Pyre for the Coldlight Walker
+> After a grim debate about preventing necromantic resurrection, [[Luxenfrix]] insisted on burning the walker's corpse with tinderbox and oil while [[Io Astraea|Io]] placed 2 gp over its eyes as passage coins to the next world.
+
+> [!quote] Luxenfrix — *charging into melee with a greataxe*
 > "Take it, take it, cunt!"
-> Luxenfrix
 >
-> *Bellowed in combat while charging into melee range with a two-handed greataxe.*
-
-# Scenes
-
-## Arming the Expedition
-
-*The party makes final trade deals and checks equipment before marching east into the tundra.*
-
-- Ji-rah purchased an enchanted greataxe (+1) for four hundred gold pieces, pulling three hundred and ten gold pieces from personal reserves and ninety gold pieces from party funds.
-- Ji-rah sold his mundane greataxe to vendor stores for thirty gold pieces.
-- Io equipped the moon-touched shortsword from the company inventory.
-- The adventurers confirmed team supplies: six healing potions, a diamond for resurrection magic, five tents, and multiple bedrolls.
-
-## Ambush on the Eastway
-
-*A radiant specter of frozen malice confronts the adventurers across the open tundra.*
-
-- Ji-rah held an attack action and hurled a handaxe (attack roll: dirty 20), dealing six slashing damage.
-- Baaa fired an Eldritch Blast (attack roll: 12) but missed the creature across the wide distance.
-- Io dashed sixty feet forward toward the target.
-- Luxenfrix dashed forward sixty feet across the snow.
-- The coldlight walker scored a critical hit on Io, dealing twenty-seven cold damage (halved through racial resistance from fifty-five) and dropping Io to zero hit points.
-- Luxenfrix triggered Rebuke the Violent; the creature saved against the spell (Wisdom save: 15) and suffered twenty-seven radiant damage.
-- The walker struck Luxenfrix with its second claw, dealing ten cold damage after racial resistance.
-- Ji-rah entered a barbarian rage and fired a breath weapon line, dealing eight lightning damage on a failed Dexterity save.
-- Baaa struck with an Agonizing Eldritch Blast for fourteen force damage.
-- Io rolled a failed death save (roll: 9).
-- Luxenfrix used Lay on Hands to restore eight hit points to Io, dashed into melee, and struck with a greataxe (attack roll: 19) for eight damage.
-- The walker struck Luxenfrix twice for thirty total damage and flashed blinding light; Luxenfrix failed the save (roll: 3) and gained the blinded condition, while Ji-rah passed (Constitution save: 16).
-- Ji-rah launched a reckless attack (attack roll: 26) with his greataxe, striking for sixteen slashing damage.
-- Baaa struck the horror with Eldritch Blast (attack roll: 20), scoring five force damage and destroying the undead monster.
-
-## Rites on the Road
-
-*The companions restore their vitality and consign an unholy corpse to ash.*
-
-- Io cast Cure Wounds on Luxenfrix for thirteen hit points and channeled Healing Hands for two hit points.
-- Luxenfrix spent seven remaining points of Lay on Hands on Io.
-- Io searched the walker’s garments (Investigation: 15), recovering rosary beads and fourteen gold pieces.
-- Io placed two gold coins across the walker's eyes as payment for passage into death.
-- Baaa shaped a twig pig effigy while Luxenfrix used a tinderbox and oil to spark a funeral pyre.
-- The party finished a short rest and spent hit dice to recover strength.
-
-## Camping Under the Aurora
-
-*The companions cooperate to build a wilderness camp and avoid the biting frost.*
-
-- Luxenfrix secured camp shelter through physical labor (Athletics check: success).
-- Io stood watch over the perimeter (Perception check: 18).
-- Ji-rah tracked prey with help from a wilderness contact and felled a moose (Athletics check: natural 20, total 28).
-- Ji-rah harvested hide and venison meat (Animal Handling check: success), providing fresh meals and exempting the group from ration consumption.
-- Baaa constructed a fire pit shrine and coaxed flames (Performance check: advantage pass).
-- The company finished a long rest under Auril’s shimmering sky, resetting hit points and gaining heroic inspiration.
-
-## Arrival at Caer-Dineval
-
-*The party enters a starving town and identifies dark fiendish influence.*
-
-- The group arrived at Caer-Dineval in mid-afternoon, noting the heraldry of a watchtower above a knucklehead trout.
-- The team made history checks to recall regional knowledge; all failed to beat a roll of ten.
-- Io observed the townsfolk (Perception: 19), noting sullen faces, crushed spirits, and an absence of hope.
-- Luxenfrix learned through street gossip that the local ferry to Easthaven remained broken for two months, blocking food shipments and mead deliveries.
-- Ji-rah spotted black-robed figures wearing chardalyn pendants (Perception: dirty 20).
-- Ji-rah identified the symbol of Levistus, archdevil of the Stygian depths, carved into the stone talismans (Religion: 16).
-- Io recalled that Levistus rules the sixth layer of the Nine Hells (Religion: 12).
-- Ji-rah scouted the fortress walls (Investigation: 16), confirming vigilant sentries and risky stealth approaches.
-- The party directed their steps toward The Uphill Climb tavern to secure rooms.
-
-# NPCs
-
-## Coldlight Walker
-
-*An undead monstrosity formed from human remains preserved in freezing frost.*
-
-The creature radiated spectral light and necrotic cold, ambushing travelers along the Eastway. It dropped Io in a single blow before dying under concentrated party fire. Its corpse burned upon a funeral pyre.
-
-## Cora Mulphoon
-
-*The distressed halfling proprietor of the Sifter's Pan back in Bremen.*
-
-Though absent from this leg of the road, her plea drove the current expedition. She seeks the rescue of her wayward son from strange cultists wearing chardalyn pendants.
-
-# Locations
-
-## Caer-Dineval
-
-*A cold, struggling settlement nestled against the waters of Lac Dinneshire.*
-
-The town suffers from crushed morale and trade starvation after its passenger ferry broke two months prior. Guarded stone walls rise above the wooden hovels, currently crawling with devil cultists.
-
-## The Eastway
-
-*The primary snow-choked trail connecting the western settlements to the lake towns.*
-
-The frozen path served as the battleground where the party clashed with the coldlight walker and set their wilderness camp.
-
-## The Uphill Climb
-
-*The local tavern in Caer-Dineval, situated along the slope below the castle.*
-
-The party went to the tavern at the end of the session to get beds, warm drinks, and local gossip.
-
-# Items
-
-## Plus-One Greataxe
-
-*A masterwork two-handed chopping weapon enchanted with minor combat magic.*
-
-Ji-rah bought this weapon in Bremen for four hundred gold pieces, using it to slice deep wounds into the coldlight walker.
-
-## Moon-Touched Shortsword
-
-*A light, nimble sword that radiates gentle moonlight on command.*
-
-Shifted into the company armory, Io claimed the blade for melee defense during road travel.
-
-## Chardalyn Talismans
-
-*Pendants carved from black, magic-soaked stone native to Icewind Dale.*
-
-Spotted around the necks of cloaked travelers in Caer-Dineval, these stones bore the infernal mark of the archdevil Levistus.
-
-# Spells
-
-## Eldritch Blast
-
-*A beam of crackling purple force fired through pact magic.*
-
-Baaa launched multiple bolts at the coldlight walker, landing the final five points of damage to shatter the creature.
-
-## Cure Wounds
-
-*A touch spell that knits flesh and mends bone through divine devotion.*
-
-Io cast this level-one spell on Luxenfrix after battle, restoring thirteen points of damage.
-
-## Rebuke the Violent
-
-*A paladin channel divinity reaction that punishes cruelty with radiant wrath.*
-
-Luxenfrix reacted to the monster's critical strike on Io, reflecting twenty-seven radiant damage back into the beast's chest.
-
-# Resources
-
-## Lay on Hands
-
-*A reservoir of holy healing power carried by paladins.*
-
-Luxenfrix spent all fifteen points during and after combat: eight to awaken Io from unconsciousness, and seven to top off Io’s health pool.
-
-## Barbarian Rage
-
-*A battle trance that stokes martial wrath and blunt force durability.*
-
-Ji-rah entered a rage during the coldlight encounter, bolstering greataxe damage output against the undead foe.
-
-## Heroic Inspiration
-
-*A reward for pluck and narrative cooperation on the trail.*
-
-The Game Master awarded heroic inspiration tokens to all party members following their wilderness camp successes.
-
-## Loric Inspiration
-
-The party awarded Luxenfrix Loric Inspiration. Rebuke the Violent turned the tables on a punishing fight against the walker.
-
-# Table Banter
-
-- **Torture Debates:** Hannah marveled at the previous session's Guantanamo-style torture.
-- **Pecan and Pemmican Talk:** The table traded stories about hardtack, dried meat bars, holiday rum, and Puerto Rican coquito traditions while waiting for camp setup.
-- **Dice Customization Obsession**: Before the game kicked off, Jo Lee introduced a new Foundry VTT dice rolling module, causing Mike, Kayleigh, Ash, and Hannah to spend significant time choosing 3D dice textures and selecting animated dice pets (including owls, slimes, and tiny dragons).
-- **Physical Injury & Advil Maydays**: Jo Lee updated the group on their severe foot injury, sporting an orthopedic boot, relying on crutches.
-- **Taco Bell Installation**: Hannah admitted to eating an emergency Taco Bell order mid-setup because she forgot to eat food all day, declaring she was "installing" her chalupa.
-- **Near-TPK Relief**: Following combat, Jo Lee admitted they first rolled a CR 8 Ice Troll on the encounter table. Yet, the "nerfed" encounter dealt 55 damage on a round-one crit.
+> *Bellowed in the heat of combat against the undead horror.*
+
+## Scene Breakdown
+
+### Arming the Expedition
+Before marching east, Ji-rah purchased a +1 greataxe for 400 gp (310 gp personal, 90 gp party) and sold his mundane greataxe for 30 gp. Io equipped the *Moon-Touched Shortsword*, and the party verified inventory: 6 *Potions of Healing*, a 300 gp diamond for resurrection magic, 5 tents, and bedrolls.
+
+### Ambush on the Eastway
+A coldlight walker confronted the party across the open tundra, dropping Io in a single critical hit before Luxenfrix reflected radiant retribution, Ji-rah raged with lightning, and Baaa landed the killing blow.
+
+> [!abstract]- Full Combat & Roll Log
+> - **Ji-rah:** Held handaxe throw (dirty 20) → 6 slashing.
+> - **Baaa:** *Eldritch Blast* (12) → miss.
+> - **Io / Luxenfrix:** Both dashed 60 ft forward.
+> - **Coldlight Walker:** Crit on Io → 27 cold (halved from 55 by resistance; Io to 0 HP); second claw → 10 cold to Luxenfrix (after resistance).
+> - **Luxenfrix:** *Rebuke the Violent* → Walker passed Wis save (15), took 27 radiant.
+> - **Ji-rah:** *Rage* + lightning breath weapon → 8 lightning (failed Dex save).
+> - **Baaa:** Agonizing *Eldritch Blast* → 14 force.
+> - **Io:** Failed death save (9).
+> - **Luxenfrix:** *Lay on Hands* → +8 HP to Io; dashed into melee, greataxe (19) → 8 damage.
+> - **Coldlight Walker:** 2 hits on Luxenfrix → 30 total damage; blinding light flash (Luxenfrix failed save 3, Blinded; Ji-rah passed Con save 16).
+> - **Ji-rah:** Reckless greataxe (26) → 16 slashing.
+> - **Baaa:** *Eldritch Blast* (20) → 5 force (killed walker).
+
+### Rites on the Road
+After combat, Io and Luxenfrix topped off party health, recovered rosary beads and 14 gp from the corpse, laid 2 gp over its eyes, burned the body alongside Baaa's twig pig effigy, and completed a short rest spending hit dice.
+
+> [!abstract]- Full Combat & Roll Log
+> - **Healing:** Io *Cure Wounds* → +13 HP to Luxenfrix; *Healing Hands* → +2 HP. Luxenfrix spent remaining 7 *Lay on Hands* on Io (15/15 total spent).
+> - **Loot:** Io 15 Investigation → rosary beads, 14 gp (-2 gp placed on corpse eyes).
+
+### Camping Under the Aurora
+Cooperating beneath the shimmering sky, the party pitched camp, hunted a wild moose to save rations, and finished a long rest—resetting HP and earning Heroic Inspiration for everyone.
+
+> [!abstract]- Full Combat & Roll Log
+> - **Luxenfrix:** Athletics pass (camp shelter).
+> - **Io:** 18 Perception (watch).
+> - **Ji-rah:** Athletics Nat 20 (28 total, felled moose); Animal Handling pass (harvested hide & venison).
+> - **Baaa:** Performance advantage pass (fire pit shrine).
+
+### Arrival at Caer-Dineval
+Arriving mid-afternoon beneath the watchtower-and-trout crest, the party found sullen, starving residents cut off for 2 months by a broken ferry to [[Easthaven]]. Ji-rah spotted black-robed figures wearing chardalyn pendants marked with [[Levistus]], scoped the vigilant castle walls, and led the group toward [[The Uphill Climb]].
+
+> [!abstract]- Full Combat & Roll Log
+> - **History checks:** All failed DC 10.
+> - **Io:** 19 Perception (townsfolk morale); 12 Religion (Levistus rules 6th layer of Nine Hells).
+> - **Ji-rah:** Dirty 20 Perception (cultist pendants); 16 Religion (symbol of Levistus); 16 Investigation (castle sentries).
+
+## Quick Reference
+
+### NPCs & Creatures
+| Name | Role / Details | Status |
+| --- | --- | --- |
+| Coldlight Walker | Undead frost horror radiating blinding light and necrotic cold | Destroyed & cremated |
+| [[Cora Mulphoon]] | Distressed halfling innkeeper in Bremen (quest giver) | Off-screen (in Bremen) |
+
+### Locations
+| Location | Description |
+| --- | --- |
+| [[Caer-Dineval]] | Struggling lakeside town on Lac Dinneshere; broken Easthaven ferry (2 months), devil cultists |
+| The Eastway | Snow-choked trail between western towns and lake towns; ambush & camp site |
+| [[The Uphill Climb]] | Local Caer-Dineval tavern below the castle; destination for rooms and gossip |
+
+### Notable Loot, Items & State Changes
+| Item / Resource | Character / Party | Details |
+| --- | --- | --- |
+| +1 Greataxe | [[Ji-rah]] | Bought for 400 gp (310 gp personal, 90 gp party); sold old greataxe (+30 gp) |
+| *Moon-Touched Shortsword* | [[Io Astraea]] | Claimed from party armory |
+| Rosary Beads & Coin | Party | Looted 14 gp from walker (-2 gp placed on eyes = +12 gp net) |
+| Chardalyn Talismans | Cultists (spotted) | Black stone pendants bearing the infernal mark of [[Levistus]] |
+| Heroic Inspiration | All Party | Awarded after wilderness camp successes |
+| Loric Inspiration | [[Luxenfrix]] | Awarded for *Rebuke the Violent* (27 radiant reflection) |
+
+## Table Banter
+
+- **Torture Debates:** Hannah marveled at Session 5's Guantanamo-style interrogation.
+- **Pecan and Pemmican Talk:** The table traded stories about hardtack, dried meat bars, holiday rum, and Puerto Rican coquito.
+- **Dice Customization Obsession:** Jo Lee introduced a new Foundry VTT 3D dice module, derailing setup as everyone picked textures and animated dice pets (owls, slimes, tiny dragons).
+- **Physical Injury & Advil Maydays:** Jo Lee updated everyone on their severe foot injury, orthopedic boot, and crutches.
+- **Taco Bell Installation:** Hannah admitted ordering emergency Taco Bell mid-setup and "installing" her chalupa.
+- **Near-TPK Relief:** Jo Lee confessed they first rolled a CR 8 Ice Troll—the "nerfed" walker still hit for 55 damage on a round-one crit.

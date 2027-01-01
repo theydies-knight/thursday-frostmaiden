@@ -7,7 +7,7 @@ party:
   - "[[Ingrid Verdugo]]"
   - "[[Luxenfrix]]"
   - "[[Niam Sol]]"
-title: Summary
+title: Baaa Hamut
 description: >-
   A satyr vestige warlock selling personal wool who shatters foes with
   hay-bursting eldritch magic

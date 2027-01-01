@@ -12,6 +12,8 @@ configuration:
     - private
     - templates
     - .obsidian
+    - .smart-env
+    - _index.md
   theme:
     fontOrigin: googleFonts
     cdnCaching: true
@@ -152,7 +154,9 @@ plugins:
   - source: "@quartz-community/explorer"
     enabled: true
     options:
-      title: Campign Wiki
+      title: Campaign Wiki
+      folderDefaultState: collapsed
+      useSavedState: false
       sort:
         - { by: folder, direction: desc }
         - title
@@ -255,15 +259,18 @@ plugins:
     options: {}
     order: 50
   - source: "@quartz-community/note-properties"
-    enabled: false
+    enabled: true
     options:
       includeAll: false
       includedProperties:
         - description
+        - summary
         - tags
         - aliases
+        - affiliations
       excludedProperties: []
       hidePropertiesView: false
+      collapsed: false
     order: 5
     layout:
       position: beforeBody

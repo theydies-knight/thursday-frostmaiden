@@ -1,7 +1,7 @@
 ---
 aliases:
   - Niam
-title: Summary
+title: Niam Sol
 description: >-
   A shadar-kai wildfire druid and secret Harper spy whose brutal interrogation
   shadowed his faith
