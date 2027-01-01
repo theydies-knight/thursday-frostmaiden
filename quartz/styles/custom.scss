@@ -69,3 +69,123 @@ img {
   max-width: 100%;
   height: auto;
 }
+
+
+@use "./base.scss";
+
+// ==========================================================================
+// 1. Narrow the reading column (65–70ch sweet spot)
+// ==========================================================================
+.page > #quartz-body .center {
+  max-width: 68ch;
+  width: 100%;
+  margin-inline: auto;
+}
+
+// ==========================================================================
+// 2. Reading rhythm & dark-mode line height
+// ==========================================================================
+article {
+  line-height: 1.65;
+
+  p {
+    margin-block: 0.85rem;
+  }
+
+  // Glue headings to the content below them (Layer-Cake hierarchy)
+  h2 {
+    margin-top: 2.25rem;
+    margin-bottom: 0.65rem;
+    padding-bottom: 0.25rem;
+    border-bottom: 1px solid var(--lightgray);
+  }
+
+  h3 {
+    margin-top: 1.5rem;
+    margin-bottom: 0.45rem;
+  }
+
+  // Slightly tighter list spacing so bullets feel grouped, not floating
+  ul,
+  ol {
+    margin-block: 0.65rem;
+
+    li {
+      margin-block: 0.3rem;
+    }
+  }
+}
+
+// Extra line-height + subtle tracking in dark mode to reduce text halation
+:root[saved-theme="dark"] article {
+  line-height: 1.72;
+  letter-spacing: 0.01em;
+}
+
+// ==========================================================================
+// 3. Tighter Quick Reference tables
+// ==========================================================================
+.table-container {
+  margin-block: 0.85rem;
+
+  table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 0.92rem;
+    line-height: 1.45;
+  }
+
+  th,
+  td {
+    padding: 0.45rem 0.7rem;
+    text-align: left;
+    vertical-align: top;
+    border-bottom: 1px solid var(--lightgray);
+  }
+
+  th {
+    font-weight: 600;
+    padding-bottom: 0.55rem;
+    border-bottom: 2px solid var(--gray);
+  }
+
+  // Keep the first column (Name/Item/Place) from wrapping awkwardly
+  td:first-child {
+    white-space: nowrap;
+  }
+}
+
+// ==========================================================================
+// 4. Compact callouts (At a Glance, Quotes, Foldable Roll Logs)
+// ==========================================================================
+.callout {
+  margin-block: 0.9rem;
+  padding: 0.65rem 1rem;
+
+  .callout-title {
+    gap: 0.45rem;
+    font-size: 0.95rem;
+    line-height: 1.35;
+  }
+
+  .callout-content {
+    font-size: 0.94rem;
+    line-height: 1.55;
+
+    > :first-child {
+      margin-top: 0.45rem;
+    }
+
+    > :last-child {
+      margin-bottom: 0.1rem;
+    }
+
+    ul {
+      margin-block: 0.35rem;
+
+      li {
+        margin-block: 0.2rem;
+      }
+    }
+  }
+}
