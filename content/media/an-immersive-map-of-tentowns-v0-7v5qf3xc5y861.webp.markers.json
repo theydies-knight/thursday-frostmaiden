@@ -1,0 +1,77 @@
+{
+  "size": {
+    "w": 1080,
+    "h": 768
+  },
+  "layers": [
+    {
+      "id": "default",
+      "name": "Default",
+      "visible": true,
+      "locked": false
+    }
+  ],
+  "markers": [
+    {
+      "type": "pin",
+      "id": "marker_wnc0r2",
+      "x": 0.6781417112299465,
+      "y": 0.39023672989266284,
+      "layer": "default",
+      "link": "",
+      "iconKey": "Here",
+      "tooltip": "Party",
+      "anchorSpace": "viewport",
+      "hudX": 507.25,
+      "hudY": 207.34375,
+      "hudModeX": "right",
+      "hudModeY": "top",
+      "hudLastWidth": 748,
+      "hudLastHeight": 531.328125,
+      "iconColor": "#ff0000",
+      "scaleLikeSticker": true,
+      "tooltipLabelAlways": true,
+      "tooltipLabelPosition": "below"
+    }
+  ],
+  "bases": [
+    {
+      "path": "media/an-immersive-map-of-tentowns-v0-7v5qf3xc5y861.webp"
+    }
+  ],
+  "overlays": [],
+  "activeBase": "media/an-immersive-map-of-tentowns-v0-7v5qf3xc5y861.webp",
+  "measurement": {
+    "displayUnit": "km",
+    "scales": {},
+    "customUnitPxPerUnit": {},
+    "travelTimePresetIds": [],
+    "travelDaysEnabled": false
+  },
+  "pinSizeOverrides": {},
+  "grids": [
+    {
+      "id": "grid_db9uv9",
+      "name": "Grid 1",
+      "visible": false,
+      "shape": "hex",
+      "color": "#1f1e1e",
+      "width": 1,
+      "opacity": 0.15,
+      "spacing": 50,
+      "offsetX": 0,
+      "offsetY": 0,
+      "playerScreen": "both",
+      "measureHexDistanceEnabled": false,
+      "measureHexDistance": 1,
+      "measureHexUnit": "mi"
+    }
+  ],
+  "panClamp": true,
+  "drawLayers": [],
+  "drawings": [],
+  "secondScreen": {
+    "showGrids": true
+  },
+  "textLayers": []
+}
