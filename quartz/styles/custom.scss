@@ -72,7 +72,7 @@ img {
 /* ==========================================================================
    1. Narrow the reading column (65–70ch sweet spot)
    ========================================================================== */
-body .page > #quartz-body .center {
+body .page >  .center {
   max-width: 68ch;
   width: 100%;
   margin-inline: auto;
@@ -82,40 +82,40 @@ body .page > #quartz-body .center {
 /* ==========================================================================
    2. Reading rhythm & dark-mode line height
    ========================================================================== */
-body #quartz-body article {
+body  article {
   line-height: 1.65;
 }
 
-body #quartz-body article p {
+body  article p {
   margin-block: 0.85rem;
 }
 
 /* Glue headings to the content below them (Layer-Cake hierarchy) */
-body #quartz-body article h2 {
+body  article h2 {
   margin-top: 2.25rem;
   margin-bottom: 0.65rem;
   padding-bottom: 0.25rem;
   border-bottom: 1px solid var(--lightgray);
 }
 
-body #quartz-body article h3 {
+body  article h3 {
   margin-top: 1.5rem;
   margin-bottom: 0.45rem;
 }
 
 /* Slightly tighter list spacing so bullets feel grouped */
-body #quartz-body article ul,
-body #quartz-body article ol {
+body  article ul,
+body  article ol {
   margin-block: 0.65rem;
 }
 
-body #quartz-body article ul li,
-body #quartz-body article ol li {
+body  article ul li,
+body  article ol li {
   margin-block: 0.3rem;
 }
 
 /* Extra line-height + subtle tracking in dark mode to reduce text halation */
-:root[saved-theme="dark"] body #quartz-body article {
+:root[saved-theme="dark"] body  article {
   line-height: 1.72;
   letter-spacing: 0.01em;
 }
@@ -123,67 +123,67 @@ body #quartz-body article ol li {
 /* ==========================================================================
    3. Tighter Quick Reference tables
    ========================================================================== */
-body #quartz-body article .table-container {
+body  article .table-container {
   margin-block: 0.85rem;
 }
 
-body #quartz-body article .table-container table {
+body  article .table-container table {
   width: 100%;
   border-collapse: collapse;
   font-size: 0.92rem;
   line-height: 1.45;
 }
 
-body #quartz-body article .table-container th,
-body #quartz-body article .table-container td {
+body  article .table-container th,
+body  article .table-container td {
   padding: 0.45rem 0.7rem;
   text-align: left;
   vertical-align: top;
   border-bottom: 1px solid var(--lightgray);
 }
 
-body #quartz-body article .table-container th {
+body  article .table-container th {
   font-weight: 600;
   padding-bottom: 0.55rem;
   border-bottom: 2px solid var(--gray);
 }
 
 /* Keep the first column (Name/Item/Place) from wrapping awkwardly */
-body #quartz-body article .table-container td:first-child {
+body  article .table-container td:first-child {
   white-space: nowrap;
 }
 
 /* ==========================================================================
    4. Compact callouts (At a Glance, Quotes, Foldable Roll Logs)
    ========================================================================== */
-body #quartz-body article .callout {
+body  article .callout {
   margin-block: 0.9rem;
   padding: 0.65rem 1rem;
 }
 
-body #quartz-body article .callout > .callout-title {
+body  article .callout > .callout-title {
   gap: 0.45rem;
   font-size: 0.95rem;
   line-height: 1.35;
 }
 
-body #quartz-body article .callout > .callout-content {
+body  article .callout > .callout-content {
   font-size: 0.94rem;
   line-height: 1.55;
 }
 
-body #quartz-body article .callout > .callout-content > :first-child {
+body  article .callout > .callout-content > :first-child {
   margin-top: 0.45rem;
 }
 
-body #quartz-body article .callout > .callout-content > :last-child {
+body  article .callout > .callout-content > :last-child {
   margin-bottom: 0.1rem;
 }
 
-body #quartz-body article .callout > .callout-content ul {
+body  article .callout > .callout-content ul {
   margin-block: 0.35rem;
 }
 
-body #quartz-body article .callout > .callout-content ul li {
+body  article .callout > .callout-content ul li {
   margin-block: 0.2rem;
 }
