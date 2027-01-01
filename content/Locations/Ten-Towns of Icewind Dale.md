@@ -1,5 +1,4 @@
 ---
-title: Ten-Towns of Icewind Dale
 aliases:
   - Ten-Towns
 ---
