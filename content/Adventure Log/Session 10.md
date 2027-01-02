@@ -2,7 +2,6 @@
 title: Two Goddesses and a Goat
 description: Inside Caer-Dineval, the party splits Ocean's 11–style—sabotaging the armory, securing Huarwar, confronting Hethyl's chilling prophecy, starting a cult rave, and splitting mid-combat on New Year's Eve.
 ---
-# Two Goddesses and a Goat
 
 > [!info] Session 10 at a Glance
 > - **Route:** Main Hall / Speaker's Den → Gatehouse Armory, Upper Keep (Kadroth's bedroom & Hethyl's room), Kennel, Kitchen & Courtyard (**The Caer**, [[Caer-Dineval]])

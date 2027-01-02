@@ -10,4 +10,48 @@ article {
   h6 {
     font-weight: 400;
   }
+
+  // Restore clear bold hierarchy in both light and dark modes
+  strong {
+    color: var(--dark);
+    font-weight: 700;
+  }
+
+  // Comfortable prose measure without truncating callouts
+  p,
+  li {
+    max-width: 68ch;
+  }
+
+  .callout {
+    max-width: 100%;
+    padding: 0.25rem 1.25rem 0.5rem;
+
+    p,
+    li {
+      max-width: 100%;
+    }
+  }
+}
+
+// Lift [!example] callout contrast in dark mode (WCAG AA)
+:root[saved-theme="dark"] .callout[data-callout="example"] {
+  --color: #c4b5fd;
+  --border: #c4b5fd44;
+  --bg: #c4b5fd14;
+}
+
+// Visually distinguish unwritten stub links from live links
+a.internal.broken {
+  text-decoration: underline dashed;
+  text-underline-offset: 3px;
+  opacity: 0.72;
+}
+
+// Keep campaign title on a single line in narrow mobile headers
+@media (max-width: 600px) {
+  .page-title {
+    font-size: 1.25rem;
+    white-space: nowrap;
+  }
 }
