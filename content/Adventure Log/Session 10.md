@@ -34,7 +34,7 @@ description: Inside Caer-Dineval, the party splits Ocean's 11–style—sabotagi
 ## Memorable Moments
 
 > [!quote] Hethyl Arkorran — *prophesying to Io*
-> "And no one can see that you are claimed by two goddesses... The Frostmaiden has also laid claim to you upon your birth."
+> "And no one can see that you are claimed by two goddesses… The Frostmaiden has also laid claim to you upon your birth."
 >
 > *Sending Io into a quiet panic attack against the door with lavender oil and tears—right before Niam saw straight through her deflection.*
 

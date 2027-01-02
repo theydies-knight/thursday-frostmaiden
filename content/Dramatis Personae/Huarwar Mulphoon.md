@@ -4,7 +4,10 @@ aliases:
   - War-with-all
 tags:
   - Neutral
-status: []
+status:
+  - "⛓️ Manacled"
+parent:
+  - "[[Cora Mulphoon]]"
 affiliations:
   - "[[Knights of the Black Sword]]"
 location:

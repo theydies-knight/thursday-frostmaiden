@@ -4,6 +4,8 @@ tags:
   - Friendly
 status: []
 affiliations: []
+friend:
+  - "[[Kadroth]]"
 location:
   - "[[Caer-Dineval]]"
 ---

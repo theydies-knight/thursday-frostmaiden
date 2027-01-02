@@ -3,7 +3,8 @@ aliases: []
 tags:
   - Hostile
 status: []
-affiliations:
+affiliations: []
+patron:
   - "[[Asmodeus]]"
 location: []
 ---

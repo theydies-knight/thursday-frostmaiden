@@ -267,7 +267,13 @@ plugins:
         - summary
         - tags
         - aliases
+        - status
         - affiliations
+        - ally
+        - adversary
+        - deity
+        - patron
+        - location
       excludedProperties: []
       hidePropertiesView: false
       collapsed: false

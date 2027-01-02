@@ -10,6 +10,8 @@ tags:
 status: []
 affiliations:
   - "[[Temple of Selune]]"
+deity:
   - "[[Selûne]]"
+  - "[[Auril, the Frostmaiden]]"
 ---
 # Summary

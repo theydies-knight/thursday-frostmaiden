@@ -1,10 +1,13 @@
 ---
 tags:
   - Neutral
-status:
+status: []
 affiliations:
   - "[[Knights of the Black Sword]]"
+patron:
   - "[[Levistus]]"
+rival:
+  - "[[Avarice]]"
 location:
   - "[[Caer-Dineval]]"
 ---

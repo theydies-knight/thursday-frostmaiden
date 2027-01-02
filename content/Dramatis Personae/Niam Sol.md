@@ -10,8 +10,10 @@ tags:
 status: []
 affiliations:
   - "[[The Harpers]]"
-  - "[[Lathander]]"
+ally:
   - "[[Beldora]]"
+deity:
+  - "[[Lathander]]"
 ---
 # Summary
 

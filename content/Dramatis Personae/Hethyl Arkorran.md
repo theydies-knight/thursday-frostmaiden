@@ -2,7 +2,8 @@
 aliases: []
 tags:
   - Neutral
-status: []
+status:
+  - "⏳ Dying"
 affiliations:
   - "[[Knights of the Black Sword]]"
 location:

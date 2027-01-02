@@ -14,7 +14,8 @@ description: >-
 tags:
   - Party
 status: []
-affiliations:
+affiliations: []
+patron:
   - "[[Old MacDonald]]"
 ---
 # Summary
