@@ -10,7 +10,7 @@ tags:
 > - **Route:** [[Bremen]] → [[Targos]] (4-hour snowshoe trek) → [[Bryn Shander]] (2-hour march ahead of blizzard)
 > - **Current Location:** Outside [[Blackiron Blades]] in [[Bryn Shander]]
 > - **Key Beats:** Tracked [[Torrga Icevein]]'s caravan via [[Jestin Hunrae]] · Gained entry to Bryn Shander · [[Niam Sol|Niam]] contacted Harper [[Beldora]] · [[Io Astraea|Io]]'s prayer summoned a shooting star
-> - **Party Status:** Long rest finished in Bremen · Io -10 gp (temple donation), +1 Story Point, free *Guiding Bolt* · Niam -1 Story Point · [[Ingrid Verdugo|Ingrid]] (Carlos) gained 1 Loric Inspiration
+> - **Party Status:** Long rest finished in Bremen · Io `-10 gp` (temple donation), `+1 Story Point`, free *Guiding Bolt* · Niam `-1 Story Point` · [[Ingrid Verdugo|Ingrid]] (Carlos) gained `1 Loric Inspiration`
 
 ## Active Threads
 
@@ -22,13 +22,13 @@ tags:
 
 ## Story Summary
 
-**Marching ahead of the storm.** Departing [[Bremen]] with [[Hlin Trollbane]]'s intel on serial killer Sephek Kaltro and Torrga Icevein's caravan, the party skipped costly 6 gp sled dogs and hiked 4 hours in snowshoes to Targos. There, the gaunt, scarecrow-like shopkeeper [[Jestin Hunrae]] at [[Triglio]] confirmed Torrga and her heat-siphoning bodyguard had departed 90 minutes earlier toward Bryn Shander.
+**Marching ahead of the storm.** Departing [[Bremen]] with [[Hlin Trollbane]]'s intel on serial killer Sephek Kaltro and Torrga Icevein's caravan, the party skipped costly `6 gp` sled dogs and hiked 4 hours in snowshoes to Targos. There, the gaunt, scarecrow-like shopkeeper [[Jestin Hunrae]] at [[Triglio]] confirmed Torrga and her heat-siphoning bodyguard had departed 90 minutes earlier toward Bryn Shander.
 
 **Bluffing the gates.** Niam read an approaching blizzard in the arctic air due by 9:00 PM, pushing the group into a 2-hour sprint southeast. At Bryn Shander's southwest gate, wary guards suspected Zhentarim ties until [[Io Astraea|Io]] defused the standoff with genuine kindness under cover of a pilgrimage to the sun god's sanctuary.
 
 **Divide and conquer.** Inside the fortified capital, [[Ingrid Verdugo|Ingrid]], [[Ji-rah]], [[Baaa Hamut|Baaa]], and [[Luxenfrix]] visited [[Blackiron Blades]], where siblings [[Elza]] and [[Garn the Hammer|Garn]] directed them to the North Look inn where Torrga's caravan bedded down. Meanwhile, Niam and Io headed to the House of the Morning Lord.
 
-**Spies and shooting stars.** Outside the temple, Niam used a secret lute counterpoint to contact undercover [[The Harpers|Harper]] agent Beldora, who warned Sephek would likely prowl alone tonight. Inside, Io donated 10 gp and prayed earnestly to [[Selûne]] and [[Amaunator]], triggering a celestial shooting star that pierced [[Auril, the Frostmaiden|Auril]]'s gloom and pointed toward a cold, malevolent entity in northern Bryn Shander.
+**Spies and shooting stars.** Outside the temple, Niam used a secret lute counterpoint to contact undercover [[The Harpers|Harper]] agent Beldora, who warned Sephek would likely prowl alone tonight. Inside, Io donated `10 gp` and prayed earnestly to [[Selûne]] and [[Amaunator]], triggering a celestial shooting star that pierced [[Auril, the Frostmaiden|Auril]]'s gloom and pointed toward a cold, malevolent entity in northern Bryn Shander.
 
 ## Memorable Moments
 
@@ -48,31 +48,31 @@ tags:
 ## Scene Breakdown
 
 ### Scene 1: The Road from Bremen
-The party finished a long rest at the Sifter's Pan in Bremen with final advice from Hlin Trollbane. Rejecting 6 gp dog sled rentals, they packed rations, leaned on Io's *Create or Destroy Water* for clean drinking water, and trudged 4 hours through crunchy February sludge on snowshoes to Targos.
+The party finished a long rest at the Sifter's Pan in Bremen with final advice from Hlin Trollbane. Rejecting `6 gp` dog sled rentals, they packed rations, leaned on Io's *Create or Destroy Water* for clean drinking water, and trudged 4 hours through crunchy February sludge on snowshoes to Targos.
 
 > [!abstract]- Full Combat & Roll Log
-> - **Freezing march:** Everyone passed DC 5 Constitution saving throws effortlessly.
+> - **Freezing march:** Everyone passed `DC 5` Constitution saving throws effortlessly.
 
 ### Scene 2: Probing Triglio in Targos
 Arriving around 2:00 PM under pitch-black skies, the party followed Baaa's nose for hay and manure to Triglio. Proprietor Jestin Hunrae revealed Torrga and her unnervingly cold bodyguard left 90 minutes earlier and explained the rigged sacrifice lotteries across [[Ten-Towns of Icewind Dale|Ten-Towns]]. Sensing a massive blizzard due by 9:00 PM, Niam urged an immediate 2-hour march to Bryn Shander.
 
 > [!abstract]- Full Combat & Roll Log
-> - **Luxenfrix:** 17 Stealth while looming in the back aisles.
-> - **Niam:** 24 Survival to forecast the 9:00 PM blizzard.
+> - **Luxenfrix:** `17` Stealth while looming in the back aisles.
+> - **Niam:** `24` Survival to forecast the 9:00 PM blizzard.
 
 ### Scene 3: The Gates of Bryn Shander
 Arriving at the southwest gate at 5:00 PM, guards halted the heavily armored party as suspected Zhentarim mercenaries. Io stepped forward claiming an escort pilgrimage to the House of the Morning Lord, disarming the hardened sentries with sincere warmth. The party split: Niam and Io headed to the temple while Ingrid, Ji-rah, Baaa, and Luxenfrix checked the market square.
 
 > [!abstract]- Full Combat & Roll Log
-> - **Io:** 16 Insight with advantage to defuse gatekeeper suspicion.
+> - **Io:** `16` Insight with advantage to defuse gatekeeper suspicion.
 
 ### Scene 4: Secrets of the Morning Lord & Blackiron Blades
-At Blackiron Blades, Elza and Garn revealed Torrga had traded an hour earlier and was staying at the North Look inn. Meanwhile, at the run-down House of the Morning Lord presided over by [[Miishan]], Niam contacted disguised beggar Beldora via lute counterpoint, learning Sephek likely prowls alone tonight. Inside, Io donated 10 gp and offered her moving prayer, receiving a shooting-star omen pointing toward a cold evil in northern Bryn Shander plus a free *Guiding Bolt*. The party reunited outside the smithy.
+At Blackiron Blades, Elza and Garn revealed Torrga had traded an hour earlier and was staying at the North Look inn. Meanwhile, at the run-down House of the Morning Lord presided over by [[Miishan]], Niam contacted disguised beggar Beldora via lute counterpoint, learning Sephek likely prowls alone tonight. Inside, Io donated `10 gp` and offered her moving prayer, receiving a shooting-star omen pointing toward a cold evil in northern Bryn Shander plus a free *Guiding Bolt*. The party reunited outside the smithy.
 
 > [!abstract]- Full Combat & Roll Log
 > - **Ji-rah (Mike):** Empty inventory check for hunt pelts at Blackiron Blades.
-> - **Niam:** Spent 1 Story Point (+1d4) + *Guidance* (+1d4) → 12 Perception to spot Beldora.
-> - **Io:** Donated 10 gp; 24 Religion check triggered the shooting star (Amaunator's Belt), gaining +1 Story Point and 1 free *Guiding Bolt*.
+> - **Niam:** Spent `1 Story Point` (`+1d4`) + *Guidance* (`+1d4`) → `12` Perception to spot Beldora.
+> - **Io:** Donated `10 gp`; `24` Religion check triggered the shooting star (Amaunator's Belt), gaining `+1 Story Point` and `1` free *Guiding Bolt*.
 
 ## Quick Reference
 
@@ -101,10 +101,10 @@ At Blackiron Blades, Elza and Garn revealed Torrga had traded an hour earlier an
 | Bagpipes | [[Baaa Hamut]] | Retconned to replace Baaa's original pan flute |
 | Party Rations & *Create or Destroy Water* | Party / [[Io Astraea]] | Restocked rations; Io covers clean drinking water |
 | Silver Moon-Pendant | [[Io Astraea]] | Taken from her deceased companion; focus for her prayer |
-| Currency | [[Io Astraea]] | -10 gp donated to House of the Morning Lord |
-| Story Points | [[Niam Sol]] / [[Io Astraea]] | Niam -1 · Io +1 (roleplay prayer) |
-| Loric Inspiration | [[Ingrid Verdugo]] | +1 point awarded to Carlos as session MVP |
-| Divine Boon & Free *Guiding Bolt* | [[Io Astraea]] | Compass sense to icy evil in northern Bryn Shander + 1 free *Guiding Bolt* |
+| Currency | [[Io Astraea]] | `-10 gp` donated to House of the Morning Lord |
+| Story Points | [[Niam Sol]] / [[Io Astraea]] | Niam `-1` · Io `+1` (roleplay prayer) |
+| Loric Inspiration | [[Ingrid Verdugo]] | `+1 point` awarded to Carlos as session MVP |
+| Divine Boon & Free *Guiding Bolt* | [[Io Astraea]] | Compass sense to icy evil in northern Bryn Shander + `1` free *Guiding Bolt* |
 | Beast Harvesting Mechanic | [[Ji-rah]] | GM approved future skill checks to skin/harvest clean arctic beast pelts |
 
 ## Table Banter

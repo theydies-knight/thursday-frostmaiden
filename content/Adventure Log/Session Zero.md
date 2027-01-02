@@ -10,7 +10,7 @@ tags:
 > - **Route:** Introduction to [[Icewind Dale]] and [[Ten-Towns of Icewind Dale|Ten-Towns]]
 > - **Current Location:** A quiet tavern in [[Ten-Towns of Icewind Dale|Ten-Towns]]
 > - **Key Beats:** Party introductions & real-life cantrip picks · Whispered secrets · Tavern vignette & [[Baaa Hamut|Baaa]]'s wool scam · [[Auril, the Frostmaiden|Auril]]'s nightly passage overhead
-> - **Party Status:** Session Zero setup · [[Baaa Hamut|Baaa]] +20 gp from Angora wool sale · [[Niam Sol|Niam]] modest silver tips
+> - **Party Status:** Session Zero setup · [[Baaa Hamut|Baaa]] `+20 gp` from Angora wool sale · [[Niam Sol|Niam]] modest silver tips
 
 ## Active Threads
 
@@ -22,7 +22,7 @@ tags:
 
 **Unlikely company in a bleak tavern.** [[Niam Sol]], a wildfire druid and musician accompanied by his fiery falcon familiar Teallach, finishes a mandolin set and realizes surviving alone is a death sentence. Nearby, [[Luxenfrix]]—a towering white dragonborn clad in mismatched furs, leather, and chainmail—sits guard by the door, tracing the sharp edge of his carved hawthorn totem until it draws blood.
 
-**Trophies, wine, and wool scams.** Across the room, [[Ji-rah]] sprawls in a booth surrounded by prey remains, wearing a bear-hide coat and a small childhood bracelet on his belt. [[Io Astraea]], a cleric of [[Selûne]] in silver robes, enters and offers her wine cup to a miserable Teallach, sparking a warm bond with Niam. Meanwhile, [[Baaa Hamut]] persuades an off-duty guard to pay 20 gp for two spools of wool pitched as luxury Angora.
+**Trophies, wine, and wool scams.** Across the room, [[Ji-rah]] sprawls in a booth surrounded by prey remains, wearing a bear-hide coat and a small childhood bracelet on his belt. [[Io Astraea]], a cleric of [[Selûne]] in silver robes, enters and offers her wine cup to a miserable Teallach, sparking a warm bond with Niam. Meanwhile, [[Baaa Hamut]] persuades an off-duty guard to pay `20 gp` for two spools of wool pitched as luxury Angora.
 
 **A game cut short by the Cold Crone.** [[Ingrid Verdugo]], a pragmatic wizard, plays a tense match of dragon chess against ancient dwarf patron Chrisstel until both blunder simultaneously—just as supernatural wind bursts the doors open, extinguishing every fire and scattering the board. Luxenfrix wrestles the doors shut while the party watches Auril, the Frostmaiden soar overhead trailing an aurora. Niam calls Teallach to relight the hearth, Ingrid gathers chess pieces with a spectral hand, and six strangers share a flame against the dark.
 
@@ -75,7 +75,7 @@ The party members introduce themselves inside a bleak tavern in Ten-Towns:
 - Ji-rah sprawls in a booth feasting on a predator he hunted earlier, wearing a bear-skin coat, a fresh beast tail trophy, and a small childhood bracelet looped on his belt—a lone memento from the parents who left him in the wild.
 
 ### Business and Games at the Tavern
-Baaa approaches weary off-duty guards and persuades one to pay 20 gp for two spools of wool yarn pitched as the finest Angora from a particular breeder. Nearby, Ingrid locks into a tense dragon chess match against ancient dwarf patron Chrisstel, whose salt-and-pepper beard is braided with beads and jewelry. Both make simultaneous critical blunders, leaving the game unresolved.
+Baaa approaches weary off-duty guards and persuades one to pay `20 gp` for two spools of wool yarn pitched as the finest Angora from a particular breeder. Nearby, Ingrid locks into a tense dragon chess match against ancient dwarf patron Chrisstel, whose salt-and-pepper beard is braided with beads and jewelry. Both make simultaneous critical blunders, leaving the game unresolved.
 
 ### The Frostmaiden's Passage
 A blistering wind bursts the tavern doors open, extinguishing every hearth fire and scattering Chrisstel's dragon chess set. Even Niam feels cold clawing at his flame. Luxenfrix wrestles the doors shut against the vacuum-like wind as the party watches Auril, the Frostmaiden soar across the starlit sky on her massive mount. Afterward, Ingrid gathers scattered chess pieces with *Mage Hand*, and Niam calls Teallach to spread his wings and relight the hearth.
@@ -105,7 +105,7 @@ A blistering wind bursts the tavern doors open, extinguishing every hearth fire 
 | Ji-rah's Bracelet | [[Ji-rah]] | Small sentimental belt memento left by his parents before he was raised in the wild |
 | Mandolin | [[Niam Sol]] | Musical instrument used to earn modest silver in taverns |
 | Dragon Chess Set | Chrisstel | Scattered by Auril's wind; pieces recovered by Ingrid's *Mage Hand* |
-| Angora Wool Sale (20 gp) | [[Baaa Hamut]] | 2 spools of yarn sold to an off-duty guard as luxury Angora |
+| Angora Wool Sale (`20 gp`) | [[Baaa Hamut]] | `2 spools` of yarn sold to an off-duty guard as luxury Angora |
 
 ---
 *Exported from GMAssistant on 2026-10-02*
